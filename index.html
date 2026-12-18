@@ -86,19 +86,20 @@ img{display:block}
 .hub::after{content:"";position:absolute;inset:0;border-radius:16px;box-shadow:inset 0 0 0 1px var(--brand)}
 .hub-ring{position:absolute;inset:0;border-radius:16px;box-shadow:0 0 0 1.5px var(--brand);animation:ring 2.6s ease-out infinite}
 @keyframes ring{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.22);opacity:0}}
-.pnode{position:absolute;background:#fff;z-index:2;transition:transform .3s}
+.pnode{position:absolute;background:#fff;z-index:2}
 .pnode.sh{box-shadow:0 4px 4px rgba(0,0,0,.25)}
 .pnode img{position:absolute}
-.pnode.ping{animation:ping .7s ease-out}
-@keyframes ping{0%{transform:scale(1)}35%{transform:scale(1.22);box-shadow:0 0 0 6px rgba(73,76,173,.18),0 4px 4px rgba(0,0,0,.25)}100%{transform:scale(1)}}
+/* every partner icon gets the same heartbeat: lub, dub, rest */
+.pnode.ping{animation:ping 1s ease-in-out}
+@keyframes ping{0%{transform:scale(1)}12%{transform:scale(1.24)}24%{transform:scale(1)}36%{transform:scale(1.16)}52%,100%{transform:scale(1)}}
 #ediSvg .ln{stroke-width:.5}
 #cycle{overflow:visible}#edi,#hero,#top{z-index:0}
 /* cycle */
 .orange{border-radius:50%;background:rgba(249,154,114,.1);filter:blur(90px)}
 .dashring{animation:dash 1.8s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-48}}
-.pc{position:absolute;background:#fff;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.1);transition:transform .5s,box-shadow .5s}
-.pc.act{transform:translateY(-8px);box-shadow:0 20px 44px rgba(73,76,173,.24)}
+.pc{position:absolute;background:#fff;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.1);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.pc.act{transform:translateY(-6px) scale(1.08);box-shadow:0 24px 52px rgba(73,76,173,.26);z-index:4}
 .pic{position:absolute;width:56px;height:56px;border-radius:28px;background:#E3E7F6;transition:background .4s}
 .pc .ic{transition:color .4s}
 .pc.act .pic{background:var(--brand)}
