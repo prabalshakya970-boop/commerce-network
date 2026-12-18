@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commerce Network | The Best E-Commerce and EDI Solution</title>
+<meta name="claude:search" content="Landing page for Commerce Network, an EDI integration and eCommerce platform for B2B, B2G and government orders, rebuilt from its Figma design. Sections: hero, EDI integration hub, purchase order to invoice cycle, why teams choose it, FAQ accordion, call to action and footer. Lavender and indigo look with animated diagrams and orbiting highlights.">
+<meta name="description" content="One platform for EDI transactions, online storefronts, and government orders, connected to the accounting and ERP systems a business already runs.">
+<style>
+@font-face{font-family:Montserrat;font-weight:400;font-style:normal;font-display:swap;src:url(fonts/montserrat-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:500;font-style:normal;font-display:swap;src:url(fonts/montserrat-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/montserrat-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:700;font-style:normal;font-display:swap;src:url(fonts/montserrat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:400;font-style:italic;font-display:swap;src:url(fonts/montserrat-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:500;font-style:italic;font-display:swap;src:url(fonts/montserrat-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:600;font-style:italic;font-display:swap;src:url(fonts/montserrat-latin-600-italic.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:700;font-style:italic;font-display:swap;src:url(fonts/montserrat-latin-700-italic.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:400;font-style:normal;font-display:swap;src:url(fonts/poppins-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:600;font-style:normal;font-display:swap;src:url(fonts/poppins-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-style:normal;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2) format("woff2")}
+:root{--brand:#494CAD;--bg:#F3F5FB}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);overflow-x:hidden}
+body{font-family:Montserrat,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+#wrap{position:relative;width:100%;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1920px;height:5935px;transform-origin:0 0}
+.sec{position:absolute;left:0;width:1920px;overflow:hidden}
+.a,.t{position:absolute;margin:0}
+.t i{font-style:italic;font-weight:500}
+img{display:block}
+.ic{position:absolute;overflow:visible}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="wrap"><div id="stage">
+<style>
+/* nav */
+.nl{position:absolute;display:flex;align-items:center;justify-content:center;font:500 18px/18px Montserrat,sans-serif;color:#1A1A1A;text-decoration:none;transition:color .25s}
+.nl::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--brand);transform:scaleX(0);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.nl.on,.nl:hover{color:var(--brand)}.nl.on::after,.nl:hover::after{transform:scaleX(1)}
+/* buttons */
+.btn{display:flex;align-items:center;justify-content:center;padding-left:2px;font:600 18px/18px Montserrat,sans-serif;letter-spacing:2px;text-decoration:none;cursor:pointer;border:0;transition:transform .25s,box-shadow .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-login{background:var(--brand);color:#fff;border-radius:8px}.btn-login:hover{box-shadow:0 12px 24px -6px rgba(73,76,173,.45)}
+.btn-grad{background:linear-gradient(90deg,#6C52E4 0%,#494CAD 100%);color:#fff;border-radius:12px;box-shadow:0 14px 28px -6px rgba(73,76,173,.32)}
+.btn-grad:hover{box-shadow:0 20px 34px -6px rgba(73,76,173,.45)}
+.btn-line{background:#fff;color:var(--brand);border:1.5px solid #ACB9E4;border-radius:12px;box-shadow:0 8px 20px -4px rgba(73,76,173,.08)}
+.btn-line:hover{border-color:var(--brand);box-shadow:0 14px 26px -6px rgba(73,76,173,.2)}
+.btn-outline{background:#fff;color:var(--brand);border:1px solid var(--brand);border-radius:8px}.btn-outline:hover{background:var(--brand);color:#fff}
+.btn-white{background:#fff;color:var(--brand);border-radius:8px}.btn-white:hover{box-shadow:0 12px 26px rgba(0,0,0,.22)}
+.btn-ghost{color:#fff;border:1px solid #fff;border-radius:8px}.btn-ghost:hover{background:rgba(255,255,255,.12)}
+/* hero */
+#hero{box-shadow:inset 0 1px rgba(73,76,173,.08),inset 0 -1px rgba(73,76,173,.08)}
+.h1{font:700 60px/78px Montserrat,sans-serif;letter-spacing:-.6px;text-transform:uppercase;text-align:center;background:linear-gradient(90deg,#6C52E4 0%,#494CAD 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.h1 .dk{-webkit-text-fill-color:#212529;color:#212529}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.glow-orbit{position:absolute;pointer-events:none;animation:orbit 18s linear infinite}
+.glow-orbit.o2{animation-duration:22s;animation-direction:reverse}
+.glow{width:100%;height:100%;border-radius:50%;filter:blur(50px);animation:breathe 9s ease-in-out infinite}
+.g1{background:radial-gradient(50% 50% at 50% 50%,rgba(73,76,173,.175) 0%,rgba(73,76,173,.245) 35%,rgba(73,76,173,.07) 75%,rgba(73,76,173,0) 100%)}
+.g2{background:radial-gradient(50% 50% at 50% 50%,rgba(86,58,200,.1875) 0%,rgba(86,58,200,.2625) 35%,rgba(86,58,200,.075) 75%,rgba(86,58,200,0) 100%);animation-delay:-4s}
+@keyframes orbit{from{transform:rotate(0deg) translateX(60px) rotate(0deg)}to{transform:rotate(360deg) translateX(60px) rotate(-360deg)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.float{position:absolute;animation:floaty var(--t,6s) ease-in-out infinite}
+.float img{transform-origin:0 0}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -16px}}
+.ghost{opacity:.4;animation:ghost 5s ease-in-out infinite}
+@keyframes ghost{0%,100%{opacity:.4}50%{opacity:.62}}
+/* reveal */
+.rv{opacity:0;translate:0 24px;transition:opacity .8s cubic-bezier(.2,.7,.2,1),translate .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;translate:0 0}
+/* edi */
+.h2{font:700 40px/52px Montserrat,sans-serif;letter-spacing:1px;color:var(--brand);text-align:center}
+.ecard{position:absolute;border-radius:32px;box-shadow:inset 0 0 0 1px #C2C2C2;transition:background .35s,box-shadow .35s,transform .35s}
+.ecard.w,.ecard:hover{background:#fff;box-shadow:inset 0 0 0 1px transparent}
+.ecard:hover{transform:translateY(-6px);box-shadow:0 18px 40px -12px rgba(73,76,173,.28)}
+.ecard .ic{z-index:1}
+.eic{position:absolute;width:40px;height:40px;border-radius:20px;background:#fff;box-shadow:0 4px 4px rgba(0,0,0,.25)}
+.lnk a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:12px}
+.lnk svg{width:16px;height:16px;transition:transform .3s}.lnk a:hover svg{transform:translateX(5px)}
+.hub{position:absolute;border-radius:16px}
+.hub img{position:absolute;left:1px;top:1px;border-radius:15px}
+.hub::after{content:"";position:absolute;inset:0;border-radius:16px;box-shadow:inset 0 0 0 1px var(--brand)}
+.hub-ring{position:absolute;inset:0;border-radius:16px;box-shadow:0 0 0 1.5px var(--brand);animation:ring 2.6s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.22);opacity:0}}
+.pnode{position:absolute;background:#fff;z-index:2;transition:transform .3s}
+.pnode.sh{box-shadow:0 4px 4px rgba(0,0,0,.25)}
+.pnode img{position:absolute}
+.pnode.ping{animation:ping .7s ease-out}
+@keyframes ping{0%{transform:scale(1)}35%{transform:scale(1.22);box-shadow:0 0 0 6px rgba(73,76,173,.18),0 4px 4px rgba(0,0,0,.25)}100%{transform:scale(1)}}
+#ediSvg .ln{stroke-width:.5}
+#cycle{overflow:visible}#edi,#hero,#top{z-index:0}
+/* cycle */
+.orange{border-radius:50%;background:rgba(249,154,114,.1);filter:blur(90px)}
+.dashring{animation:dash 1.8s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-48}}
+.pc{position:absolute;background:#fff;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.1);transition:transform .5s,box-shadow .5s}
+.pc.act{transform:translateY(-8px);box-shadow:0 20px 44px rgba(73,76,173,.24)}
+.pic{position:absolute;width:56px;height:56px;border-radius:28px;background:#E3E7F6;transition:background .4s}
+.pc .ic{transition:color .4s}
+.pc.act .pic{background:var(--brand)}
+.pc.act .pic+.ic path{stroke:#fff}
+.dv{position:absolute;width:1px;background:#333}
+.bdg{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:24.5px;background:var(--brand);color:#fff;font:700 24px/31.2px Montserrat,sans-serif;z-index:3;transition:transform .4s,box-shadow .4s}
+.bdg.act{transform:scale(1.14);box-shadow:0 0 0 9px rgba(73,76,173,.16)}
+/* why */
+.core{position:absolute;border-radius:50%;background:var(--brand)}
+.node{position:absolute;width:64px;height:64px;border-radius:50%;background:#fff;color:var(--brand);z-index:3;transition:background .45s,color .45s,transform .45s,box-shadow .45s}
+.node .ic{width:32px;height:32px}
+.node.act{background:var(--brand);color:#fff;transform:scale(1.06);box-shadow:0 0 0 8px rgba(73,76,173,.12)}
+.nlab{transition:color .3s}
+.nlab.act{font-weight:700!important}
+.stat{position:absolute;background:#fff;border-radius:8px;transition:transform .35s,box-shadow .35s}
+.stat:hover{transform:translateX(-8px);box-shadow:0 14px 30px -10px rgba(73,76,173,.25)}
+/* faq */
+#faqs{display:flex;flex-direction:column;gap:32px}
+.faq{background:#fff;border-radius:16px;transition:box-shadow .3s}
+.faq:hover{box-shadow:0 10px 26px -8px rgba(73,76,173,.2)}
+.faq .q{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;align-items:flex-start;width:100%;padding:24.5px 24px 0 25px;cursor:pointer;font:600 18px/30.6px Montserrat,sans-serif;color:#333}
+.faq .q svg{flex:none;width:24px;height:24px;margin-top:.5px;transition:transform .4s}
+.faq .an{display:grid;grid-template-rows:1fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.faq .an p{min-height:0;overflow:hidden;margin:0;padding:16px 25px 24.5px;font:600 18px/27px Montserrat,sans-serif;color:#333;transition:padding .45s,opacity .35s}
+.faq.closed .an{grid-template-rows:0fr}
+.faq.closed .an p{padding-top:0;padding-bottom:24.5px;opacity:0}
+.faq.closed .q svg{transform:rotate(45deg)}
+/* cta */
+.ctabox{position:absolute;background:var(--brand);border-radius:32px;overflow:hidden}
+.rocket{animation:rocket 4.6s ease-in-out infinite}
+@keyframes rocket{0%,100%{translate:0 0}50%{translate:6px -14px}}
+.dots circle{animation:tw 3.2s ease-in-out infinite}
+.dots circle:nth-child(3n){animation-delay:-1.1s}.dots circle:nth-child(3n+1){animation-delay:-2.2s}.dots circle:nth-child(4n){animation-duration:4.1s}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.3}}
+/* footer */
+.fl a,.pp a{color:#fff;text-decoration:none;display:inline-block;transition:transform .25s,opacity .25s}
+.fl a:hover{transform:translateX(5px)}
+.soc{position:absolute;border-radius:8px;box-shadow:inset 0 0 0 1px #fff;color:#fff;transition:background .25s,color .25s,transform .25s}
+.soc svg{position:absolute;inset:0;width:40px;height:40px}
+.soc:hover{background:#fff;color:var(--brand);transform:translateY(-3px)}
+</style>
+<header class="sec " id="top" style="top:0px;height:128px;background:#F3F5FB">
+<a class="a" href="#hero" aria-label="Commerce Network home"><img class="a " src="assets/logo-commerce-network.webp" alt="Commerce Network" style="left:120px;top:24px;width:231px;height:80px;" width="231" height="80"></a>
+<nav class="a" aria-label="Primary" style="left:0;top:0;width:1920px;height:128px">
+<a class="nl on" href="#hero" style="left:551px;top:39px;width:105px;height:50px;">Home</a>
+<a class="nl" href="#edi" style="left:696px;top:39px;width:171px;height:50px;">EDI Solutions</a>
+<a class="nl" href="#edi" style="left:907px;top:39px;width:212px;height:50px;">eCommerce Suite</a>
+<a class="nl" href="#cycle" style="left:1159px;top:39px;width:230px;height:50px;">Integration Services</a>
+<a class="nl" href="#cta" style="left:1429px;top:39px;width:121px;height:50px;">Contact</a>
+</nav>
+<a class="a btn btn-login" href="#cta" style="left:1658px;top:34px;width:142px;height:60px;">LOG IN</a>
+</header>
+<section class="sec " id="hero" style="top:128px;height:900px;background:#F3F5FB">
+<div class="float" style="left:248.305px;top:262.824px;--t:6.5s"><img src="assets/amazon.webp" alt="Amazon" width="100" height="100" style="width:100px;height:100px;transform:rotate(-14.784deg)"></div>
+<div class="float" style="left:1565.34px;top:253.608px;--t:7.2s"><img src="assets/shopify.webp" alt="Shopify" width="100" height="100" style="width:100px;height:100px;transform:rotate(7.88853deg)"></div>
+<div class="float" style="left:119.367px;top:720.398px;--t:7.8s"><img src="assets/tungsten-automation.webp" alt="Tungsten Automation" width="150" height="85" style="width:150px;height:84.7892px;transform:rotate(-13.9068deg)"></div>
+<div class="float" style="left:1680.59px;top:665.859px;--t:8.4s"><img src="assets/brand-loader.webp" alt="Integration partner" width="150" height="96" style="width:150px;height:96.1596px;transform:rotate(15.4848deg)"></div>
+<div class="float" style="left:1375.99px;top:524.426px;--t:6.1s"><img src="assets/netsuite.webp" alt="NetSuite" width="100" height="77" style="width:100px;height:77px;transform:rotate(-10.1585deg)"></div>
+<div class="float" style="left:464.188px;top:529.457px;--t:5.6s"><img src="assets/quickbooks.webp" alt="QuickBooks" width="114" height="100" style="width:114px;height:100px;transform:rotate(8.41253deg)"></div>
+<div class="float" style="left:870px;top:743px;--t:6.8s"><img src="assets/paygen.webp" alt="PayGen" width="180" height="35" style="width:180px;height:35px"></div>
+<img class="a ghost" src="assets/cn-mark-hero.webp" alt="" style="left:866px;top:272px;width:200px;height:152px;border-radius:16px;" width="200" height="152">
+<h1 class="t h1" style="left:467px;top:59.79px;width:1000px"><span class="dk">The best</span> E-Commerce&nbsp;<br>and EDI Solution</h1>
+<p class="t rv" style="left:617.5px;top:229.83px;font-family:Montserrat,sans-serif;font-weight:500;font-size:26px;line-height:33.8px;color:#494CAD;font-style:italic;width:700px;text-align:center;" >for B2B, B2G, and Government Orders</p>
+<p class="t rv" style="left:576.95px;top:424.29px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#333333;width:780px;text-align:center;" >One platform for EDI transactions, online storefronts, and government orders,&nbsp;<br>connected to the accounting and ERP systems a business already runs.</p>
+<a class="a btn btn-grad rv" href="#cta" style="left:639.5px;top:518px;width:286px;height:64px;">REQUEST A DEMO</a>
+<a class="a btn btn-line rv" href="#edi" style="left:945.5px;top:518px;width:349px;height:64px;">EXPLORE EDI SERVICES</a>
+<div class="glow-orbit o1" style="left:315px;top:421px;width:700px;height:400px;"><div class="glow g1"></div></div>
+<div class="glow-orbit o2" style="left:905px;top:420px;width:700px;height:400px;"><div class="glow g2"></div></div>
+</section>
+<section class="sec " id="edi" style="top:1028px;height:837px;background:#F3F5FB">
+<h2 class="t h2 rv" style="left:505.85px;top:99.64px;font-family:Montserrat,sans-serif;font-weight:700;font-size:40px;line-height:52px;color:#494CAD;letter-spacing:1px;width:900px;text-align:center;" >EDI integration <i>that</i><br><i>handles the whole order</i></h2>
+<p class="t rv" style="left:509.95px;top:218.87px;font-family:Montserrat,sans-serif;font-weight:400;font-size:20px;line-height:34px;color:#333333;width:900px;text-align:center;" >Work with commercial and government buyers from one place</p>
+<svg id="ediSvg" class="a" style="left:0;top:0;width:1920px;height:837px" viewBox="0 1028 1920 837" fill="none" aria-hidden="true"><path class="ln" d="M861 1502H702.555C689.803 1498.12 683.543 1491.15 673.7 1472.26L591 1305" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M1060 1495H1218.44C1231.2 1491.33 1237.46 1484.76 1247.3 1466.92L1330 1309" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M1060 1560H1218.44C1231.2 1563.67 1237.46 1570.24 1247.3 1588.08L1330 1746" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M861 1561H702.555C689.803 1564.67 683.543 1571.24 673.7 1589.08L591 1747" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M611 1291L688.213 1445.06C697.09 1461.37 702.847 1464.45 713.364 1468H861" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M1310 1291L1232.79 1445.06C1223.91 1461.37 1218.15 1464.45 1207.64 1468H1060" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M1310 1765L1232.79 1610.94C1223.91 1594.63 1218.15 1591.55 1207.64 1588H1060" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M611 1766L688.213 1611.94C697.09 1595.63 702.847 1592.55 713.364 1589H861" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M861 1531H698.477C685.287 1528.33 678.896 1523.96 670.068 1508.94L581 1338" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M1060 1528H1222.52C1235.71 1525.33 1242.1 1520.96 1250.93 1505.94L1340 1335" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M1060 1528H1222.52C1235.71 1530.67 1242.1 1535.04 1250.93 1550.06L1340 1721" stroke-width="0.5" stroke="#494CAD"/><path class="ln" d="M861 1532H698.477C685.287 1534.67 678.896 1539.04 670.068 1554.06L581 1725" stroke-width="0.5" stroke="#494CAD"/><rect x="849" y="1466" width="12" height="4" fill="#494CAD"/><rect x="1060" y="1466" width="12" height="4" fill="#494CAD"/><rect x="1060" y="1586" width="12" height="4" fill="#494CAD"/><rect x="849" y="1587" width="12" height="4" fill="#494CAD"/><rect x="849" y="1529" width="12" height="4" fill="black"/><rect x="1060" y="1526" width="12" height="4" fill="black"/><rect x="1060" y="1526" width="12" height="4" fill="#494CAD"/><rect x="849" y="1530" width="12" height="4" fill="#494CAD"/><g id="ediDots"></g></svg>
+<div class="hub" style="left:861px;top:405px;width:200px;height:192px;"><span class="hub-ring"></span><img src="assets/cn-mark-hub.webp" alt="Commerce Network" width="198" height="190"></div>
+<div class="pnode" data-cx="646.0" data-cy="1467.0" style="left:626px;top:420px;width:40px;height:38px;border-radius:19.0px"><img src="assets/dla-seal.webp" alt="DLA" width="24" height="30" style="left:8px;top:4px;width:24px;height:30px"></div>
+<div class="pnode sh" data-cx="652.0" data-cy="1689.5" style="left:632px;top:643px;width:40px;height:37px;border-radius:18.5px"><img src="assets/quickbooks-sm.webp" alt="QuickBooks" width="24" height="21" style="left:8px;top:8px;width:24px;height:21px"></div>
+<div class="pnode" data-cx="1261.0" data-cy="1391.0" style="left:1241px;top:344px;width:40px;height:38px;border-radius:19.0px"><img src="assets/dla-seal.webp" alt="DLA" width="24" height="30" style="left:8px;top:4px;width:24px;height:30px"></div>
+<div class="pnode sh" data-cx="1259.0" data-cy="1558.5" style="left:1239px;top:512px;width:40px;height:37px;border-radius:18.5px"><img src="assets/quickbooks-sm.webp" alt="QuickBooks" width="24" height="21" style="left:8px;top:8px;width:24px;height:21px"></div>
+<div class="pnode sh" data-cx="1256.5" data-cy="1663.0" style="left:1239px;top:618px;width:35px;height:34px;border-radius:17.0px"><img src="assets/netsuite-sm.webp" alt="NetSuite" width="24" height="18" style="left:5.5px;top:8px;width:24px;height:18px"></div>
+<div class="pnode sh" data-cx="646.0" data-cy="1349.5" style="left:626px;top:305px;width:40px;height:33px;border-radius:16.5px"><img src="assets/gsa.webp" alt="GSA" width="24" height="20" style="left:8px;top:6.5px;width:24px;height:20px"></div>
+<div class="pnode sh" data-cx="641.5" data-cy="1609.0" style="left:624px;top:564px;width:35px;height:34px;border-radius:17.0px"><img src="assets/netsuite-sm.webp" alt="NetSuite" width="24" height="18" style="left:5.5px;top:8px;width:24px;height:18px"></div>
+<div class="pnode sh" data-cx="1261.0" data-cy="1494.5" style="left:1241px;top:450px;width:40px;height:33px;border-radius:16.5px"><img src="assets/gsa.webp" alt="GSA" width="24" height="20" style="left:8px;top:6.5px;width:24px;height:20px"></div>
+<article class="ecard w rv" style="left:120px;top:100px;width:396px;height:277px;--d:0s">
+<span class="eic" style="left:20px;top:20px"></span>
+<svg class="ic " style="left:28px;top:28px;width:24px;height:24px;" viewBox="148 1156 24 24" fill="none" aria-hidden="true"><path d="M155.94 1171.26C155.85 1171.26 155.77 1171.25 155.68 1171.21C154.87 1170.91 154.19 1170.32 153.76 1169.55C152.76 1167.75 153.38 1165.4 155.13 1164.31L157.47 1162.86C158.33 1162.33 159.34 1162.17 160.3 1162.42C161.26 1162.67 162.07 1163.3 162.56 1164.18C163.56 1165.98 162.94 1168.33 161.19 1169.42L160.93 1169.61C160.59 1169.85 160.12 1169.77 159.88 1169.44C159.64 1169.1 159.72 1168.63 160.05 1168.39L160.36 1168.17C161.48 1167.47 161.86 1166.02 161.25 1164.91C160.96 1164.39 160.49 1164.02 159.93 1163.87C159.37 1163.72 158.78 1163.82 158.27 1164.13L155.93 1165.58C154.85 1166.25 154.47 1167.7 155.08 1168.82C155.33 1169.27 155.73 1169.62 156.21 1169.8C156.6 1169.94 156.8 1170.37 156.65 1170.76C156.54 1171.07 156.25 1171.26 155.94 1171.26Z" fill="#292D32"/><path d="M160.66 1173.65C160.36 1173.65 160.05 1173.61 159.75 1173.53C158.79 1173.28 157.98 1172.65 157.5 1171.77C156.5 1169.97 157.12 1167.62 158.87 1166.53L159.13 1166.34C159.47 1166.1 159.94 1166.18 160.18 1166.51C160.42 1166.85 160.34 1167.32 160.01 1167.56L159.7 1167.78C158.58 1168.48 158.2 1169.93 158.81 1171.04C159.1 1171.56 159.57 1171.93 160.13 1172.08C160.69 1172.23 161.28 1172.13 161.79 1171.82L164.13 1170.37C165.21 1169.7 165.59 1168.25 164.98 1167.13C164.73 1166.68 164.33 1166.33 163.85 1166.15C163.46 1166.01 163.26 1165.58 163.41 1165.19C163.55 1164.8 163.98 1164.6 164.37 1164.75C165.18 1165.05 165.86 1165.64 166.29 1166.41C167.29 1168.21 166.67 1170.56 164.92 1171.65L162.58 1173.1C161.99 1173.46 161.33 1173.65 160.66 1173.65Z" fill="#494CAD"/><path d="M160 1178.75C154.07 1178.75 149.25 1173.93 149.25 1168C149.25 1162.07 154.07 1157.25 160 1157.25C165.93 1157.25 170.75 1162.07 170.75 1168C170.75 1173.93 165.93 1178.75 160 1178.75ZM160 1158.75C154.9 1158.75 150.75 1162.9 150.75 1168C150.75 1173.1 154.9 1177.25 160 1177.25C165.1 1177.25 169.25 1173.1 169.25 1168C169.25 1162.9 165.1 1158.75 160 1158.75Z" fill="#494CAD"/></svg>
+<h3 class="t " style="left:20.01px;top:78.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#494CAD;white-space:nowrap;" >EDI Integration Platform</h3>
+<p class="t " style="left:19.75px;top:132.2px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#333333;width:356px;" >Exchange purchase orders, ship notices, and invoices with your trading partners.</p>
+<div class="t lnk" style="left:20.03px;top:241.99px;font-family:Montserrat,sans-serif;font-weight:500;font-size:14px;line-height:14px;color:#494CAD;letter-spacing:2px;white-space:nowrap;" ><a href="#edi">EXPLORE EDI SOLUTIONS<svg viewBox="0 0 16 16" fill="none"><path d="M7.62 3.95L11.67 8l-4.05 4.05M.33 8h11.22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</article>
+<article class="ecard rv" style="left:120px;top:441px;width:396px;height:244px;--d:0.1s">
+<span class="eic" style="left:21px;top:21px"></span>
+<svg class="ic " style="left:29px;top:29px;width:24px;height:24px;" viewBox="149 1498 24 24" fill="none" aria-hidden="true"><path d="M171 1520.75H151C150.59 1520.75 150.25 1520.41 150.25 1520C150.25 1519.59 150.59 1519.25 151 1519.25H171C171.41 1519.25 171.75 1519.59 171.75 1520C171.75 1520.41 171.41 1520.75 171 1520.75Z" fill="#494CAD"/><path d="M163.5 1504.23C162.56 1504.23 161.62 1504.05 160.72 1503.69C160.44 1503.58 160.25 1503.3 160.25 1502.99V1499.99C160.25 1499.74 160.37 1499.51 160.58 1499.37C160.79 1499.23 161.05 1499.2 161.28 1499.29C162.71 1499.86 164.29 1499.86 165.72 1499.29C165.95 1499.2 166.21 1499.23 166.42 1499.37C166.63 1499.51 166.75 1499.74 166.75 1499.99V1502.99C166.75 1503.3 166.56 1503.57 166.28 1503.69C165.38 1504.05 164.44 1504.23 163.5 1504.23ZM161.75 1502.47C162.89 1502.82 164.11 1502.82 165.25 1502.47V1501.02C164.1 1501.3 162.9 1501.3 161.75 1501.02V1502.47Z" fill="#494CAD"/><path d="M161 1506.75C160.59 1506.75 160.25 1506.41 160.25 1506V1503C160.25 1502.59 160.59 1502.25 161 1502.25C161.41 1502.25 161.75 1502.59 161.75 1503V1506C161.75 1506.41 161.41 1506.75 161 1506.75Z" fill="#494CAD"/><path d="M169 1520.75H153C152.59 1520.75 152.25 1520.41 152.25 1520V1509C152.25 1506.58 153.58 1505.25 156 1505.25H166C168.42 1505.25 169.75 1506.58 169.75 1509V1520C169.75 1520.41 169.41 1520.75 169 1520.75ZM153.75 1519.25H168.25V1509C168.25 1507.42 167.58 1506.75 166 1506.75H156C154.42 1506.75 153.75 1507.42 153.75 1509V1519.25Z" fill="#494CAD"/><path d="M168.42 1510.75H153.58C153.17 1510.75 152.83 1510.41 152.83 1510C152.83 1509.59 153.17 1509.25 153.58 1509.25H168.42C168.83 1509.25 169.17 1509.59 169.17 1510C169.17 1510.41 168.83 1510.75 168.42 1510.75Z" fill="#494CAD"/><path d="M157.74 1510H156.24V1520H157.74V1510Z" fill="#494CAD"/><path d="M161.74 1510H160.24V1520H161.74V1510Z" fill="#494CAD"/><path d="M165.74 1510H164.24V1520H165.74V1510Z" fill="#494CAD"/></svg>
+<h3 class="t " style="left:20.96px;top:77.4px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#1A1A1A;white-space:nowrap;" >Government Orders</h3>
+<p class="t " style="left:20.96px;top:129.2px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#333333;width:356px;" >Answer GSA and FEMA orders without building EDI files by hand.</p>
+<div class="t lnk" style="left:21.03px;top:207.99px;font-family:Montserrat,sans-serif;font-weight:500;font-size:14px;line-height:14px;color:#494CAD;letter-spacing:2px;white-space:nowrap;" ><a href="#edi">EXPLORE GOVERNMENT EDI<svg viewBox="0 0 16 16" fill="none"><path d="M7.62 3.95L11.67 8l-4.05 4.05M.33 8h11.22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</article>
+<article class="ecard rv" style="left:1404px;top:100px;width:396px;height:244px;--d:0.05s">
+<span class="eic" style="left:21px;top:21px"></span>
+<svg class="ic " style="left:29px;top:29px;width:24px;height:24px;" viewBox="1433 1157 24 24" fill="none" aria-hidden="true"><path d="M1451.19 1174.75H1440.54C1439.55 1174.75 1438.6 1174.33 1437.93 1173.6C1437.26 1172.87 1436.92 1171.89 1437 1170.9L1437.83 1160.94C1437.86 1160.63 1437.75 1160.33 1437.54 1160.1C1437.33 1159.87 1437.04 1159.75 1436.73 1159.75H1435C1434.59 1159.75 1434.25 1159.41 1434.25 1159C1434.25 1158.59 1434.59 1158.25 1435 1158.25H1436.74C1437.47 1158.25 1438.16 1158.56 1438.65 1159.09C1438.92 1159.39 1439.12 1159.74 1439.23 1160.13H1451.72C1452.73 1160.13 1453.66 1160.53 1454.34 1161.25C1455.01 1161.98 1455.35 1162.93 1455.27 1163.94L1454.73 1171.44C1454.62 1173.27 1453.02 1174.75 1451.19 1174.75ZM1439.28 1161.62L1438.5 1171.02C1438.45 1171.6 1438.64 1172.15 1439.03 1172.58C1439.42 1173.01 1439.96 1173.24 1440.54 1173.24H1451.19C1452.23 1173.24 1453.17 1172.36 1453.25 1171.32L1453.79 1163.82C1453.83 1163.23 1453.64 1162.67 1453.25 1162.26C1452.86 1161.84 1452.32 1161.61 1451.73 1161.61H1439.28V1161.62Z" fill="#494CAD"/><path d="M1449.25 1179.75C1448.15 1179.75 1447.25 1178.85 1447.25 1177.75C1447.25 1176.65 1448.15 1175.75 1449.25 1175.75C1450.35 1175.75 1451.25 1176.65 1451.25 1177.75C1451.25 1178.85 1450.35 1179.75 1449.25 1179.75ZM1449.25 1177.25C1448.97 1177.25 1448.75 1177.47 1448.75 1177.75C1448.75 1178.03 1448.97 1178.25 1449.25 1178.25C1449.53 1178.25 1449.75 1178.03 1449.75 1177.75C1449.75 1177.47 1449.53 1177.25 1449.25 1177.25Z" fill="#494CAD"/><path d="M1441.25 1179.75C1440.15 1179.75 1439.25 1178.85 1439.25 1177.75C1439.25 1176.65 1440.15 1175.75 1441.25 1175.75C1442.35 1175.75 1443.25 1176.65 1443.25 1177.75C1443.25 1178.85 1442.35 1179.75 1441.25 1179.75ZM1441.25 1177.25C1440.97 1177.25 1440.75 1177.47 1440.75 1177.75C1440.75 1178.03 1440.97 1178.25 1441.25 1178.25C1441.53 1178.25 1441.75 1178.03 1441.75 1177.75C1441.75 1177.47 1441.53 1177.25 1441.25 1177.25Z" fill="#494CAD"/><path d="M1454 1165.75H1442C1441.59 1165.75 1441.25 1165.41 1441.25 1165C1441.25 1164.59 1441.59 1164.25 1442 1164.25H1454C1454.41 1164.25 1454.75 1164.59 1454.75 1165C1454.75 1165.41 1454.41 1165.75 1454 1165.75Z" fill="#494CAD"/></svg>
+<h3 class="t " style="left:20.96px;top:77.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#1A1A1A;white-space:nowrap;" >Order Automation</h3>
+<p class="t " style="left:20.36px;top:129.2px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#333333;width:356px;" >Catch price errors and send each order to the right supplier automatically.</p>
+<div class="t lnk" style="left:21.03px;top:207.99px;font-family:Montserrat,sans-serif;font-weight:500;font-size:14px;line-height:14px;color:#494CAD;letter-spacing:2px;white-space:nowrap;" ><a href="#cycle">EXPLORE ORDER AUTOMATION<svg viewBox="0 0 16 16" fill="none"><path d="M7.62 3.95L11.67 8l-4.05 4.05M.33 8h11.22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</article>
+<article class="ecard rv" style="left:1404px;top:408px;width:396px;height:280px;--d:0.15s">
+<span class="eic" style="left:21px;top:21px"></span>
+<svg class="ic " style="left:29px;top:29px;width:24px;height:24px;" viewBox="1433 1465 24 24" fill="none" aria-hidden="true"><path d="M1445 1478.3C1444.87 1478.3 1444.74 1478.27 1444.62 1478.2L1435.79 1473.09C1435.44 1472.88 1435.31 1472.42 1435.52 1472.06C1435.73 1471.7 1436.19 1471.58 1436.55 1471.79L1445 1476.68L1453.4 1471.82C1453.76 1471.61 1454.22 1471.74 1454.43 1472.09C1454.64 1472.45 1454.51 1472.91 1454.16 1473.12L1445.39 1478.2C1445.26 1478.26 1445.13 1478.3 1445 1478.3Z" fill="#494CAD"/><path d="M1445 1487.36C1444.59 1487.36 1444.25 1487.02 1444.25 1486.61V1477.54C1444.25 1477.13 1444.59 1476.79 1445 1476.79C1445.41 1476.79 1445.75 1477.13 1445.75 1477.54V1486.61C1445.75 1487.02 1445.41 1487.36 1445 1487.36Z" fill="#494CAD"/><path d="M1445 1487.75C1444.12 1487.75 1443.25 1487.56 1442.56 1487.18L1437.22 1484.21C1435.77 1483.41 1434.64 1481.48 1434.64 1479.82V1474.17C1434.64 1472.51 1435.77 1470.59 1437.22 1469.78L1442.56 1466.82C1443.93 1466.06 1446.07 1466.06 1447.44 1466.82L1452.78 1469.79C1454.23 1470.59 1455.36 1472.52 1455.36 1474.18V1479.83C1455.36 1481.49 1454.23 1483.41 1452.78 1484.22L1447.44 1487.18C1446.75 1487.56 1445.88 1487.75 1445 1487.75ZM1445 1467.75C1444.37 1467.75 1443.75 1467.88 1443.29 1468.13L1437.95 1471.1C1436.99 1471.63 1436.14 1473.07 1436.14 1474.17V1479.82C1436.14 1480.92 1436.99 1482.36 1437.95 1482.9L1443.29 1485.87C1444.2 1486.38 1445.8 1486.38 1446.71 1485.87L1452.05 1482.9C1453.01 1482.36 1453.86 1480.93 1453.86 1479.82V1474.17C1453.86 1473.07 1453.01 1471.63 1452.05 1471.09L1446.71 1468.12C1446.25 1467.88 1445.63 1467.75 1445 1467.75Z" fill="#494CAD"/></svg>
+<h3 class="t " style="left:20.76px;top:77.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#1A1A1A;width:354px;" >QuickBooks and NetSuite Syncs</h3>
+<p class="t " style="left:20.96px;top:165.2px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#333333;width:356px;" >Orders and invoices land in your accounting system with no re-keying.</p>
+<div class="t lnk" style="left:21.03px;top:243.99px;font-family:Montserrat,sans-serif;font-weight:500;font-size:14px;line-height:14px;color:#494CAD;letter-spacing:2px;white-space:nowrap;" ><a href="#cycle">EXPLORE INTEGRATIONS<svg viewBox="0 0 16 16" fill="none"><path d="M7.62 3.95L11.67 8l-4.05 4.05M.33 8h11.22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</article>
+</section>
+<section class="sec " id="cycle" style="top:1865px;height:1228px;background:#FFFFFF">
+<div class="a" style="left:560px;top:255px;width:800px;height:800px;border-radius:50%;background:linear-gradient(180deg,rgba(73,76,173,.05) 54.5%,rgba(243,245,251,.1) 100%)"></div>
+<div class="a orange" style="left:-346px;top:-39px;width:520px;height:397px;"></div><div class="a orange" style="left:1751px;top:827px;width:520px;height:397px;"></div>
+<h2 class="t h2 rv" style="left:367.6px;top:60.84px;font-family:Montserrat,sans-serif;font-weight:700;font-size:40px;line-height:52px;color:#494CAD;letter-spacing:1px;width:1200px;text-align:center;" >From Purchase Order <i>To Invoice</i></h2>
+<svg class="a" style="left:0;top:0;width:1920px;height:1228px" viewBox="0 1865 1920 1228" fill="none" aria-hidden="true"><circle class="dashring" cx="963" cy="2517" r="260" stroke="#494CAD" stroke-width="2" stroke-dasharray="12 12"/><path d="M1127.5 2336.5L1159.5 2348L1154 2314.5" stroke-width="2" stroke="#494CAD"/><path d="M1143.5 2680.39L1132.56 2712.59L1165.96 2706.5" stroke-width="2" stroke="#494CAD"/><path d="M816.485 2710.33L783 2704.42L794.094 2736.5" stroke-width="2" stroke="#494CAD"/><path d="M769.557 2370.55L776.382 2337.24L744.007 2347.46" stroke-width="2" stroke="#494CAD"/><circle id="cyHalo" r="13" fill="#494CAD" opacity=".16" cx="963" cy="2257"/><circle id="cyDot" r="6.5" fill="#494CAD" cx="963" cy="2257"/></svg>
+<div class="hub" style="left:860px;top:559px;width:201px;height:193px;"><img src="assets/cn-mark-cycle.webp" alt="Commerce Network" width="199" height="191"></div>
+<article class="pc" data-s="0" style="left:691px;top:172px;width:538px;height:202px;">
+<span class="pic" style="left:32px;top:32px"></span>
+<svg class="ic " style="left:48px;top:48px;width:24px;height:24px;" viewBox="739 2085 24 24" fill="none" aria-hidden="true"><path d="M748 2107H754C759 2107 761 2105 761 2100V2094C761 2089 759 2087 754 2087H748C743 2087 741 2089 741 2094V2100C741 2105 743 2107 748 2107Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M748 2096.51L751 2099.51L754 2096.51" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M751 2099.51V2091.51" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M745 2101.51C748.89 2102.81 753.11 2102.81 757 2101.51" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg>
+<span class="dv" style="left:365.5px;top:32px;height:138px"></span>
+<div class="t " style="left:123.98px;top:32.26px;font-family:Montserrat,sans-serif;font-weight:700;font-size:16px;line-height:24px;color:#494CAD;white-space:nowrap;" >01</div>
+<h3 class="t " style="left:124.01px;top:64.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#494CAD;white-space:nowrap;" >Receive</h3>
+<p class="t " style="left:123.96px;top:108.2px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#333333;width:229.5px;" >An EDI 850 arrives and becomes an order.</p>
+<img class="a" src="assets/chip-edi-850.webp" alt="EDI 850" width="120" height="47" style="left:390px;top:77.5px;width:120px;height:47px">
+</article>
+<article class="pc" data-s="1" style="left:1262px;top:517px;width:538px;height:233px;">
+<span class="pic" style="left:32px;top:32px"></span>
+<svg class="ic " style="left:48px;top:48px;width:24px;height:24px;" viewBox="1310 2430 24 24" fill="none" aria-hidden="true"><path d="M1319 2452H1325C1330 2452 1332 2450 1332 2445V2439C1332 2434 1330 2432 1325 2432H1319C1314 2432 1312 2434 1312 2439V2445C1312 2450 1314 2452 1319 2452Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1317.75 2442L1320.58 2444.83L1326.25 2439.17" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg>
+<span class="dv" style="left:400.5px;top:32px;height:169px"></span>
+<div class="t " style="left:123.98px;top:32.26px;font-family:Montserrat,sans-serif;font-weight:700;font-size:16px;line-height:24px;color:#494CAD;white-space:nowrap;" >02</div>
+<h3 class="t " style="left:124.02px;top:64.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#494CAD;white-space:nowrap;" >Validate and route</h3>
+<p class="t " style="left:122.75px;top:108.2px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#333333;width:264.5px;" >Prices are checked. The order goes to the right supplier by EDI, email, or portal.</p>
+<img class="a" src="assets/doc-edi-850.webp" alt="EDI 850 checklist" width="80" height="112" style="left:425px;top:60.5px;width:80px;height:112px">
+</article>
+<article class="pc" data-s="2" style="left:689px;top:935px;width:542px;height:233px;">
+<span class="pic" style="left:32px;top:32px"></span>
+<svg class="ic " style="left:48px;top:48px;width:24px;height:24px;" viewBox="737 2848 24 24" fill="none" aria-hidden="true"><path d="M760 2865.91C760.02 2866.66 759.82 2867.37 759.46 2867.98C759.26 2868.34 758.99 2868.67 758.69 2868.94C758 2869.58 757.09 2869.97 756.08 2870C754.62 2870.03 753.33 2869.28 752.62 2868.13C752.24 2867.54 752.01 2866.83 752 2866.08C751.97 2864.82 752.53 2863.68 753.43 2862.93C754.11 2862.37 754.97 2862.02 755.91 2862C758.12 2861.95 759.95 2863.7 760 2865.91Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M754.44 2866.03L755.45 2866.99L757.54 2864.97" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M740.17 2855.44L749 2860.55L757.77 2855.47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M749 2869.61V2860.54" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M758.61 2857.17V2862.83C758.61 2862.88 758.61 2862.92 758.6 2862.97C757.9 2862.36 757 2862 756 2862C755.06 2862 754.19 2862.33 753.5 2862.88C752.58 2863.61 752 2864.74 752 2866C752 2866.75 752.21 2867.46 752.58 2868.06C752.67 2868.22 752.78 2868.37 752.9 2868.51L751.07 2869.52C749.93 2870.16 748.07 2870.16 746.93 2869.52L741.59 2866.56C740.38 2865.89 739.39 2864.21 739.39 2862.83V2857.17C739.39 2855.79 740.38 2854.11 741.59 2853.44L746.93 2850.48C748.07 2849.84 749.93 2849.84 751.07 2850.48L756.41 2853.44C757.62 2854.11 758.61 2855.79 758.61 2857.17Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg>
+<span class="dv" style="left:365.5px;top:32px;height:169px"></span>
+<div class="t " style="left:123.98px;top:32.26px;font-family:Montserrat,sans-serif;font-weight:700;font-size:16px;line-height:24px;color:#494CAD;white-space:nowrap;" >03</div>
+<h3 class="t " style="left:124.01px;top:64.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#494CAD;white-space:nowrap;" >Fulfill</h3>
+<p class="t " style="left:123.96px;top:108.2px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#333333;width:229.5px;" >Acknowledgment (855), ship notice (856), and invoice (810) flow back.</p>
+<img class="a" src="assets/chip-edi-855.webp" alt="EDI 855" width="120" height="47" style="left:390px;top:41.5px;width:120px;height:47px">
+<img class="a" src="assets/chip-edi-856.webp" alt="EDI 856" width="120" height="48" style="left:390px;top:92.5px;width:120px;height:48px">
+<img class="a" src="assets/chip-edi-810.webp" alt="EDI 810" width="120" height="47" style="left:390px;top:144.5px;width:120px;height:47px">
+</article>
+<article class="pc" data-s="3" style="left:120px;top:533px;width:538px;height:202px;">
+<span class="pic" style="left:30px;top:32px"></span>
+<svg class="ic " style="left:46px;top:48px;width:24px;height:24px;" viewBox="166 2446 24 24" fill="none" aria-hidden="true"><path d="M169.58 2451.16H183.42C185.08 2451.16 186.42 2452.5 186.42 2454.16V2457.48" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M172.74 2448L169.58 2451.16L172.74 2454.32" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M186.42 2464.84H172.58C170.92 2464.84 169.58 2463.5 169.58 2461.84V2458.52" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M183.26 2468L186.42 2464.84L183.26 2461.68" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg>
+<span class="dv" style="left:363.5px;top:32px;height:138px"></span>
+<div class="t " style="left:121.98px;top:32.26px;font-family:Montserrat,sans-serif;font-weight:700;font-size:16px;line-height:24px;color:#494CAD;white-space:nowrap;" >04</div>
+<h3 class="t " style="left:122.03px;top:64.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#494CAD;white-space:nowrap;" >Sync</h3>
+<p class="t " style="left:121.96px;top:108.2px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#333333;width:229.5px;" >QuickBooks or NetSuite updates with no re-entry.</p>
+<img class="a" src="assets/quickbooks-wordmark.webp" alt="QuickBooks" width="120" height="40" style="left:388px;top:55px;width:120px;height:40px">
+<img class="a" src="assets/oracle-netsuite.webp" alt="Oracle NetSuite" width="120" height="40" style="left:388px;top:107px;width:120px;height:40px">
+</article>
+<div class="bdg" data-s="0" style="left:925px;top:374px;width:69.42px;height:49px;">01</div>
+<div class="bdg" data-s="1" style="left:1192px;top:611px;width:69.42px;height:49px;">02</div>
+<div class="bdg" data-s="2" style="left:930px;top:886px;width:69.42px;height:49px;">03</div>
+<div class="bdg" data-s="3" style="left:658px;top:606px;width:69.42px;height:49px;">04</div>
+</section>
+<section class="sec " id="why" style="top:3093px;height:891px;background:#F3F5FB">
+<h2 class="t h2 rv" style="left:361.1px;top:99.64px;font-family:Montserrat,sans-serif;font-weight:700;font-size:40px;line-height:52px;color:#494CAD;letter-spacing:1px;width:1200px;text-align:center;" >Why Teams <i>Choose Commerce Network?</i></h2>
+<svg class="a" style="left:0;top:0;width:1920px;height:891px" viewBox="0 3093 1920 891" fill="none" aria-hidden="true"><circle cx="697" cy="3605" r="274.5" stroke="#494CAD" stroke-width="1"/><circle id="whyHalo" r="12" fill="#494CAD" opacity=".15" cx="697" cy="3330"/><circle id="whyDot" r="6" fill="#494CAD" cx="697" cy="3330"/></svg>
+<div class="core" style="left:519px;top:335px;width:356px;height:353px;"></div>
+<svg class="ic " style="left:681px;top:411px;width:32px;height:32px;color:#fff" viewBox="681 3504 32 32" fill="none" aria-hidden="true"><path d="M683.667 3506.67H685.987C687.427 3506.67 688.56 3507.91 688.44 3509.33L687.333 3522.61C687.147 3524.79 688.867 3526.65 691.053 3526.65H705.253C707.173 3526.65 708.853 3525.08 709 3523.17L709.72 3513.17C709.88 3510.96 708.2 3509.16 705.973 3509.16H688.76" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M704.333 3531.67C704.333 3532.59 703.587 3533.33 702.667 3533.33C701.746 3533.33 701 3532.59 701 3531.67C701 3530.75 701.746 3530 702.667 3530C703.587 3530 704.333 3530.75 704.333 3531.67Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M693.667 3531.67C693.667 3532.59 692.92 3533.33 692 3533.33C691.079 3533.33 690.333 3532.59 690.333 3531.67C690.333 3530.75 691.079 3530 692 3530C692.92 3530 693.667 3530.75 693.667 3531.67Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M693 3514.67H709" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></svg>
+<div class="t " style="left:554.65px;top:469.02px;font-family:Poppins,sans-serif;font-weight:700;font-size:24px;line-height:31.2px;color:#fff;width:284px;text-align:center;" >One platform</div>
+<div class="t " style="left:559.0px;top:519.72px;font-family:Poppins,sans-serif;font-weight:400;font-size:18px;line-height:36px;color:#fff;width:276px;text-align:center;" >EDI, government orders, and&nbsp;<br>accounting sync in one&nbsp;<br>system.</div>
+<div class="node" data-n="0" style="left:474px;top:288px;width:64px;height:64px;"><svg class="ic " style="left:16px;top:16px;width:32px;height:32px;" viewBox="490 3397 32 32" fill="none" aria-hidden="true"><path d="M514 3422.15H512.987C511.92 3422.15 510.907 3422.56 510.16 3423.31L507.88 3425.56C506.84 3426.59 505.147 3426.59 504.107 3425.56L501.827 3423.31C501.08 3422.56 500.053 3422.15 499 3422.15H498C495.787 3422.15 494 3420.37 494 3418.19V3403.64C494 3401.45 495.787 3399.68 498 3399.68H514C516.213 3399.68 518 3401.45 518 3403.64V3418.19C518 3420.36 516.213 3422.15 514 3422.15Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M499.333 3409.21C499.333 3407.97 500.347 3406.96 501.587 3406.96C502.827 3406.96 503.84 3407.97 503.84 3409.21C503.84 3411.72 500.28 3411.99 499.493 3414.37C499.333 3414.87 499.747 3415.36 500.267 3415.36H503.84" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M511.387 3415.35V3407.73C511.387 3407.39 511.16 3407.08 510.827 3406.99C510.493 3406.89 510.133 3407.03 509.947 3407.32C508.987 3408.87 507.947 3410.63 507.04 3412.17C506.893 3412.43 506.893 3412.76 507.04 3413.01C507.187 3413.27 507.467 3413.43 507.773 3413.43H512.667" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg></div>
+<div class="t nlab" style="left:163.01px;top:302.8px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:23.4px;color:#494CAD;white-space:nowrap;" data-n="0">Managed EDI and 24/7 support</div>
+<div class="node" data-n="1" style="left:865px;top:288px;width:64px;height:64px;"><svg class="ic " style="left:16px;top:16px;width:32px;height:32px;" viewBox="881 3397 32 32" fill="none" aria-hidden="true"><path d="M883.667 3399.67H885.987C887.427 3399.67 888.56 3400.91 888.44 3402.33L887.333 3415.61C887.147 3417.79 888.867 3419.65 891.053 3419.65H905.253C907.173 3419.65 908.853 3418.08 909 3416.17L909.72 3406.17C909.88 3403.96 908.2 3402.16 905.973 3402.16H888.76" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M904.333 3424.67C904.333 3425.59 903.587 3426.33 902.667 3426.33C901.746 3426.33 901 3425.59 901 3424.67C901 3423.75 901.746 3423 902.667 3423C903.587 3423 904.333 3423.75 904.333 3424.67Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M893.667 3424.67C893.667 3425.59 892.92 3426.33 892 3426.33C891.079 3426.33 890.333 3425.59 890.333 3424.67C890.333 3423.75 891.079 3423 892 3423C892.92 3423 893.667 3423.75 893.667 3424.67Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M893 3407.67H909" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg></div>
+<div class="t nlab" style="left:949.0px;top:308.85px;font-family:Montserrat,sans-serif;font-weight:700;font-size:18px;line-height:23.4px;color:#494CAD;white-space:nowrap;" data-n="1">One Platform</div>
+<div class="node" data-n="2" style="left:865px;top:677px;width:64px;height:64px;"><svg class="ic " style="left:16px;top:16px;width:32px;height:32px;" viewBox="881 3786 32 32" fill="none" aria-hidden="true"><path d="M885.227 3795.92L897 3802.73L908.693 3795.96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M897 3814.81V3802.72" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M894.24 3789.31L887.12 3793.25C885.507 3794.15 884.187 3796.39 884.187 3798.23V3805.76C884.187 3807.6 885.507 3809.84 887.12 3810.73L894.24 3814.69C895.76 3815.53 898.253 3815.53 899.773 3814.69L906.893 3810.73C908.507 3809.84 909.827 3807.6 909.827 3805.76V3798.23C909.827 3796.39 908.507 3794.15 906.893 3793.25L899.773 3789.29C898.24 3788.45 895.76 3788.45 894.24 3789.31Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg></div>
+<div class="t nlab" style="left:949.01px;top:697.8px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:23.4px;color:#494CAD;white-space:nowrap;" data-n="2">EDI and non-EDI partners</div>
+<div class="node" data-n="3" style="left:474px;top:677px;width:64px;height:64px;"><svg class="ic " style="left:16px;top:16px;width:32px;height:32px;" viewBox="490 3786 32 32" fill="none" aria-hidden="true"><path d="M510 3802C510 3804.21 508.209 3806 506 3806C503.791 3806 502 3804.21 502 3802C502 3799.79 503.791 3798 506 3798C508.209 3798 510 3799.79 510 3802Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M492.667 3803.17V3800.83C492.667 3799.44 493.8 3798.29 495.2 3798.29C497.613 3798.29 498.6 3796.59 497.387 3794.49C496.693 3793.29 497.107 3791.73 498.32 3791.04L500.627 3789.72C501.68 3789.09 503.04 3789.47 503.667 3790.52L503.813 3790.77C505.013 3792.87 506.987 3792.87 508.2 3790.77L508.347 3790.52C508.973 3789.47 510.333 3789.09 511.387 3789.72L513.693 3791.04C514.907 3791.73 515.32 3793.29 514.627 3794.49C513.413 3796.59 514.4 3798.29 516.813 3798.29C518.2 3798.29 519.347 3799.43 519.347 3800.83V3803.17C519.347 3804.56 518.213 3805.71 516.813 3805.71C514.4 3805.71 513.413 3807.41 514.627 3809.51C515.32 3810.72 514.907 3812.27 513.693 3812.96L511.387 3814.28C510.333 3814.91 508.973 3814.53 508.347 3813.48L508.2 3813.23C507 3811.13 505.027 3811.13 503.813 3813.23L503.667 3813.48C503.04 3814.53 501.68 3814.91 500.627 3814.28L498.32 3812.96C497.107 3812.27 496.693 3810.71 497.387 3809.51C498.6 3807.41 497.613 3805.71 495.2 3805.71C493.8 3805.71 492.667 3804.56 492.667 3803.17Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg></div>
+<div class="t nlab" style="left:228.02px;top:696.87px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:23.4px;color:#494CAD;white-space:nowrap;" data-n="3">Automation with control</div>
+<div class="stat rv" style="left:1309px;top:232px;width:396px;height:133px;--d:0.0s">
+<div class="t " style="left:41.98px;top:19.71px;font-family:Montserrat,sans-serif;font-weight:700;font-size:32px;line-height:41.6px;color:#494CAD;white-space:nowrap;" data-to="10" data-suf="+">10+</div>
+<div class="t " style="left:42.02px;top:74.42px;font-family:Montserrat,sans-serif;font-weight:600;font-size:24px;line-height:36px;color:#494CAD;white-space:nowrap;" >Years in operation</div>
+<svg class="ic " style="left:304px;top:41.5px;width:50px;height:50px;" viewBox="1613 3366.5 50 50" fill="none" aria-hidden="true"><path d="M1629.67 3370.67V3376.92" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1646.33 3370.67V3376.92" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1620.29 3385.44H1655.71" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1656.75 3384.21V3401.92C1656.75 3408.17 1653.62 3412.33 1646.33 3412.33H1629.67C1622.37 3412.33 1619.25 3408.17 1619.25 3401.92V3384.21C1619.25 3377.96 1622.37 3373.79 1629.67 3373.79H1646.33C1653.62 3373.79 1656.75 3377.96 1656.75 3384.21Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1645.7 3395.04H1645.72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1645.7 3401.29H1645.72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1637.99 3395.04H1638.01" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1637.99 3401.29H1638.01" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1630.28 3395.04H1630.3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1630.28 3401.29H1630.3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg>
+</div>
+<div class="stat rv" style="left:1309px;top:445px;width:396px;height:133px;--d:0.12s">
+<div class="t " style="left:41.98px;top:19.71px;font-family:Montserrat,sans-serif;font-weight:700;font-size:32px;line-height:41.6px;color:#494CAD;white-space:nowrap;" data-to="100" data-suf="+">100+</div>
+<div class="t " style="left:42.00px;top:74.42px;font-family:Montserrat,sans-serif;font-weight:600;font-size:24px;line-height:36px;color:#494CAD;white-space:nowrap;" >Trading Partners</div>
+<svg class="ic " style="left:304px;top:41.5px;width:50px;height:50px;" viewBox="1613 3579.5 50 50" fill="none" aria-hidden="true"><path d="M1650.5 3594.42C1650.37 3594.4 1650.23 3594.4 1650.1 3594.42C1647.23 3594.31 1644.94 3591.96 1644.94 3589.04C1644.94 3586.06 1647.33 3583.67 1650.31 3583.67C1653.29 3583.67 1655.69 3586.08 1655.69 3589.04C1655.67 3591.96 1653.37 3594.31 1650.5 3594.42Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1648.35 3609.58C1651.21 3610.06 1654.35 3609.56 1656.56 3608.08C1659.5 3606.13 1659.5 3602.92 1656.56 3600.96C1654.33 3599.48 1651.15 3598.98 1648.29 3599.48" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1625.44 3594.42C1625.56 3594.4 1625.71 3594.4 1625.83 3594.42C1628.71 3594.31 1631 3591.96 1631 3589.04C1631 3586.06 1628.6 3583.67 1625.63 3583.67C1622.65 3583.67 1620.25 3586.08 1620.25 3589.04C1620.27 3591.96 1622.56 3594.31 1625.44 3594.42Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1627.58 3609.58C1624.73 3610.06 1621.58 3609.56 1619.37 3608.08C1616.44 3606.13 1616.44 3602.92 1619.37 3600.96C1621.6 3599.48 1624.79 3598.98 1627.65 3599.48" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1638 3609.98C1637.87 3609.96 1637.73 3609.96 1637.6 3609.98C1634.73 3609.88 1632.44 3607.52 1632.44 3604.6C1632.44 3601.63 1634.83 3599.23 1637.81 3599.23C1640.79 3599.23 1643.19 3601.65 1643.19 3604.6C1643.17 3607.52 1640.87 3609.9 1638 3609.98Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1631.94 3616.54C1629 3618.5 1629 3621.71 1631.94 3623.67C1635.27 3625.9 1640.73 3625.9 1644.06 3623.67C1647 3621.71 1647 3618.5 1644.06 3616.54C1640.75 3614.33 1635.27 3614.33 1631.94 3616.54Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg>
+</div>
+<div class="stat rv" style="left:1309px;top:658px;width:396px;height:133px;--d:0.24s">
+<div class="t " style="left:41.97px;top:19.77px;font-family:Montserrat,sans-serif;font-weight:700;font-size:32px;line-height:41.6px;color:#494CAD;white-space:nowrap;" data-to="200" data-suf="k+">200k+</div>
+<div class="t " style="left:42.00px;top:74.42px;font-family:Montserrat,sans-serif;font-weight:600;font-size:24px;line-height:36px;color:#494CAD;white-space:nowrap;" >Transaction Volume</div>
+<svg class="ic " style="left:304px;top:41.5px;width:50px;height:50px;" viewBox="1613 3792.5 50 50" fill="none" aria-hidden="true"><path d="M1619.25 3838.33H1656.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1624.67 3809.96H1621.33C1620.19 3809.96 1619.25 3810.9 1619.25 3812.04V3830C1619.25 3831.15 1620.19 3832.08 1621.33 3832.08H1624.67C1625.81 3832.08 1626.75 3831.15 1626.75 3830V3812.04C1626.75 3810.9 1625.81 3809.96 1624.67 3809.96Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1639.67 3803.31H1636.33C1635.19 3803.31 1634.25 3804.25 1634.25 3805.4V3830C1634.25 3831.15 1635.19 3832.08 1636.33 3832.08H1639.67C1640.81 3832.08 1641.75 3831.15 1641.75 3830V3805.4C1641.75 3804.25 1640.81 3803.31 1639.67 3803.31Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1654.67 3796.67H1651.33C1650.19 3796.67 1649.25 3797.6 1649.25 3798.75V3830C1649.25 3831.15 1650.19 3832.08 1651.33 3832.08H1654.67C1655.81 3832.08 1656.75 3831.15 1656.75 3830V3798.75C1656.75 3797.6 1655.81 3796.67 1654.67 3796.67Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg>
+</div>
+</section>
+<section class="sec " id="faq" style="top:3984px;height:714px;background:#E3E7F6">
+<h2 class="t rv" style="left:405.04px;top:80.64px;font-family:Montserrat,sans-serif;font-weight:700;font-size:40px;line-height:52px;color:#333333;letter-spacing:1px;white-space:nowrap;" >Quick <i>answers</i></h2>
+<button id="collapse" class="a btn btn-outline rv" style="left:1305.5px;top:81.5px;width:209px;height:59px;">COLLAPSE ALL</button>
+<div id="faqs" class="a" style="left:405px;top:201px;width:1110px;">
+<div class="faq rv"><button class="q" aria-expanded="true"><span>Which EDI documents are supported?</span><svg viewBox="0 0 24 24" fill="none"><path d="M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10Z" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.17 14.83l5.66-5.66M14.83 14.83L9.17 9.17" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="an"><p>EDI 850, 855, 856, 810, 860, and 997.</p></div></div>
+<div class="faq rv"><button class="q" aria-expanded="true"><span>Do my suppliers need EDI?</span><svg viewBox="0 0 24 24" fill="none"><path d="M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10Z" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.17 14.83l5.66-5.66M14.83 14.83L9.17 9.17" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="an"><p>No. Orders can go by email or portal.</p></div></div>
+<div class="faq rv"><button class="q" aria-expanded="true"><span>Can I run government and commercial orders together?</span><svg viewBox="0 0 24 24" fill="none"><path d="M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10Z" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.17 14.83l5.66-5.66M14.83 14.83L9.17 9.17" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="an"><p>Yes. Both run through the same platform.</p></div></div>
+</div></section>
+<section class="sec " id="cta" style="top:4698px;height:589px;background:#F3F5FB">
+<div class="ctabox rv" style="left:120px;top:109px;width:1680px;height:377px;">
+<span class="a" style="left:1426px;top:144px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.1)"></span>
+<svg class="a dots" style="left:80px;top:193px;width:127px;height:127px" viewBox="200 5000 127 127" aria-hidden="true"><circle cx="203.5" cy="5003.5" r="3.5" fill="white" fill-opacity="0.25"/><circle cx="275.5" cy="5003.5" r="3.5" fill="white" fill-opacity="0.25"/><circle cx="323.5" cy="5003.5" r="3.5" fill="#878787" fill-opacity="0.7"/><circle cx="203.5" cy="5027.5" r="3.5" fill="white" fill-opacity="0.475"/><circle cx="227.5" cy="5027.5" r="3.5" fill="white" fill-opacity="0.7"/><circle cx="299.5" cy="5027.5" r="3.5" fill="white" fill-opacity="0.7"/><circle cx="203.5" cy="5051.5" r="3.5" fill="#878787" fill-opacity="0.7"/><circle cx="227.5" cy="5051.5" r="3.5" fill="white" fill-opacity="0.25"/><circle cx="251.5" cy="5051.5" r="3.5" fill="white" fill-opacity="0.475"/><circle cx="299.5" cy="5051.5" r="3.5" fill="white" fill-opacity="0.25"/><circle cx="203.5" cy="5075.5" r="3.5" fill="#494CAD" fill-opacity="0.25"/><circle cx="227.5" cy="5075.5" r="3.5" fill="white" fill-opacity="0.475"/><circle cx="251.5" cy="5075.5" r="3.5" fill="white" fill-opacity="0.7"/><circle cx="275.5" cy="5075.5" r="3.5" fill="#494CAD" fill-opacity="0.25"/><circle cx="299.5" cy="5075.5" r="3.5" fill="white" fill-opacity="0.475"/><circle cx="323.5" cy="5075.5" r="3.5" fill="white" fill-opacity="0.7"/><circle cx="203.5" cy="5099.5" r="3.5" fill="white" fill-opacity="0.475"/><circle cx="227.5" cy="5099.5" r="3.5" fill="#878787" fill-opacity="0.7"/><circle cx="275.5" cy="5099.5" r="3.5" fill="white" fill-opacity="0.475"/><circle cx="299.5" cy="5099.5" r="3.5" fill="#878787" fill-opacity="0.7"/><circle cx="323.5" cy="5099.5" r="3.5" fill="white" fill-opacity="0.25"/><circle cx="203.5" cy="5123.5" r="3.5" fill="white" fill-opacity="0.7"/><circle cx="251.5" cy="5123.5" r="3.5" fill="white" fill-opacity="0.475"/><circle cx="299.5" cy="5123.5" r="3.5" fill="#494CAD" fill-opacity="0.25"/><circle cx="323.5" cy="5123.5" r="3.5" fill="white" fill-opacity="0.475"/></svg>
+<img class="a rocket" src="assets/rocket.webp" alt="" width="193" height="193" style="left:1456px;top:164px;width:193px;height:193px">
+<h2 class="t " style="left:82.00px;top:60.84px;font-family:Montserrat,sans-serif;font-weight:700;font-size:40px;line-height:52px;color:#fff;letter-spacing:1px;width:1520px;text-align:center;" >See Your Order <i>Process Running in Commerce Network</i></h2>
+<p class="t " style="left:165.55px;top:128.19px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#fff;width:1344px;text-align:center;" >We will walk through your current process, from the first EDI 850 to the invoice.</p>
+<div class="t " style="left:391.85px;top:294.59px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:18px;color:#fff;white-space:nowrap;" >202-280-7060</div>
+<div class="t " style="left:612.97px;top:294.57px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:18px;color:#fff;white-space:nowrap;" >info@commerce-network.com</div>
+<div class="t " style="left:1002.04px;top:294.57px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:18px;color:#fff;white-space:nowrap;" >commerce-network.io</div>
+<a class="a btn btn-white" href="#cta" style="left:546.5px;top:183px;width:246px;height:60px">REQUEST A DEMO</a>
+<a class="a btn btn-ghost" href="#edi" style="left:824.5px;top:183px;width:309px;height:60px">EXPLORE EDI SERVICES</a>
+<svg class="ic " style="left:355px;top:293px;width:24px;height:24px;" viewBox="475 5100 24 24" fill="none" aria-hidden="true"><path d="M496.97 5118.33C496.97 5118.69 496.89 5119.06 496.72 5119.42C496.55 5119.78 496.33 5120.12 496.04 5120.44C495.55 5120.98 495.01 5121.37 494.4 5121.62C493.8 5121.87 493.15 5122 492.45 5122C491.43 5122 490.34 5121.76 489.19 5121.27C488.04 5120.78 486.89 5120.12 485.75 5119.29C484.6 5118.45 483.51 5117.52 482.47 5116.49C481.44 5115.45 480.51 5114.36 479.68 5113.22C478.86 5112.08 478.2 5110.94 477.72 5109.81C477.24 5108.67 477 5107.58 477 5106.54C477 5105.86 477.12 5105.21 477.36 5104.61C477.6 5104 477.98 5103.44 478.51 5102.94C479.15 5102.31 479.85 5102 480.59 5102C480.87 5102 481.15 5102.06 481.4 5102.18C481.66 5102.3 481.89 5102.48 482.07 5102.74L484.39 5106.01C484.57 5106.26 484.7 5106.49 484.79 5106.71C484.88 5106.92 484.93 5107.13 484.93 5107.32C484.93 5107.56 484.86 5107.8 484.72 5108.03C484.59 5108.26 484.4 5108.5 484.16 5108.74L483.4 5109.53C483.29 5109.64 483.24 5109.77 483.24 5109.93C483.24 5110.01 483.25 5110.08 483.27 5110.16C483.3 5110.24 483.33 5110.3 483.35 5110.36C483.53 5110.69 483.84 5111.12 484.28 5111.64C484.73 5112.16 485.21 5112.69 485.73 5113.22C486.27 5113.75 486.79 5114.24 487.32 5114.69C487.84 5115.13 488.27 5115.43 488.61 5115.61C488.66 5115.63 488.72 5115.66 488.79 5115.69C488.87 5115.72 488.95 5115.73 489.04 5115.73C489.21 5115.73 489.34 5115.67 489.45 5115.56L490.21 5114.81C490.46 5114.56 490.7 5114.37 490.93 5114.25C491.16 5114.11 491.39 5114.04 491.64 5114.04C491.83 5114.04 492.03 5114.08 492.25 5114.17C492.47 5114.26 492.7 5114.39 492.95 5114.56L496.26 5116.91C496.52 5117.09 496.7 5117.3 496.81 5117.55C496.91 5117.8 496.97 5118.05 496.97 5118.33Z" stroke-width="1.5" stroke-miterlimit="10" stroke="white"/></svg>
+<svg class="ic " style="left:581px;top:295px;width:24px;height:24px;" viewBox="701 5102 24 24" fill="none" aria-hidden="true"><path d="M718 5120.5H708C705 5120.5 703 5119 703 5115.5V5108.5C703 5105 705 5103.5 708 5103.5H718C721 5103.5 723 5105 723 5108.5V5115.5C723 5119 721 5120.5 718 5120.5Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M718 5109L714.87 5111.5C713.84 5112.32 712.15 5112.32 711.12 5111.5L708 5109" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></svg>
+<svg class="ic " style="left:970px;top:293px;width:24px;height:24px;" viewBox="1090 5100 24 24" fill="none" aria-hidden="true"><path d="M1112 5112C1112 5117.52 1107.52 5122 1102 5122C1096.48 5122 1092 5117.52 1092 5112C1092 5106.48 1096.48 5102 1102 5102C1107.52 5102 1112 5106.48 1112 5112Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M1098 5103H1099C1097.05 5108.84 1097.05 5115.16 1099 5121H1098" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M1105 5103C1106.95 5108.84 1106.95 5115.16 1105 5121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M1093 5116V5115C1098.84 5116.95 1105.16 5116.95 1111 5115V5116" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M1093 5109C1098.84 5107.05 1105.16 5107.05 1111 5109" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></svg>
+</div></section>
+<footer class="sec " id="footer" style="top:5287px;height:648px;background:#494CAD">
+<img class="a " src="assets/logo-commerce-network-white.webp" alt="Commerce Network" style="left:120px;top:60px;width:231px;height:80px;" width="231" height="80">
+<p class="t " style="left:119.16px;top:180.2px;font-family:Montserrat,sans-serif;font-weight:400;font-size:18px;line-height:30.6px;color:#fff;width:382px;" >Commerce Network connects your ERP, accounting, eCommerce, and supplier systems into one automated order workflow.</p>
+<h4 class="t " style="left:685.66px;top:60.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#fff;white-space:nowrap;" >COMPANY</h4>
+<h4 class="t " style="left:1058.31px;top:60.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#fff;white-space:nowrap;" >RESOURCES</h4>
+<h4 class="t " style="left:1505.96px;top:60.38px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;line-height:36px;color:#fff;white-space:nowrap;" >CONNECT</h4>
+<div class="t fl" style="left:685.71px;top:128.25px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:30.6px;color:#fff;white-space:nowrap;" ><a href="#hero">Home</a></div>
+<div class="t fl" style="left:685.71px;top:183.25px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:30.6px;color:#fff;white-space:nowrap;" ><a href="#edi">Features</a></div>
+<div class="t fl" style="left:685.71px;top:238.27px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:30.6px;color:#fff;white-space:nowrap;" ><a href="#edi">E-commerce Suite</a></div>
+<div class="t fl" style="left:685.71px;top:293.27px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:30.6px;color:#fff;white-space:nowrap;" ><a href="#edi">EDI Services</a></div>
+<div class="t fl" style="left:1058.32px;top:128.2px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:30.6px;color:#fff;white-space:nowrap;" ><a href="#why">Why choose us?</a></div>
+<div class="t fl" style="left:1058.31px;top:183.29px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:30.6px;color:#fff;white-space:nowrap;" ><a href="#faq">FAQ</a></div>
+<div class="t fl" style="left:1506.04px;top:128.29px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:30.6px;color:#fff;white-space:nowrap;" ><a href="#cta">Contact Us</a></div>
+<div class="t fl" style="left:1510.85px;top:183.29px;font-family:Montserrat,sans-serif;font-weight:500;font-size:18px;line-height:30.6px;color:#fff;white-space:nowrap;" ><a href="#cta">202-280-7060</a></div>
+<span class="a" style="left:120px;top:421px;width:1680px;height:1px;background:#fff"></span>
+<svg class="ic " style="left:120px;top:470px;width:24px;height:24px;" viewBox="120 5757 24 24" fill="none" aria-hidden="true"><path d="M132 5779C126.48 5779 122 5774.52 122 5769C122 5763.48 126.48 5759 132 5759C137.52 5759 142 5763.48 142 5769C142 5774.52 137.52 5779 132 5779Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M134.88 5772C134.17 5772.62 133.25 5773 132.24 5773C130.03 5773 128.24 5771.21 128.24 5769C128.24 5766.79 130.03 5765 132.24 5765C133.25 5765 134.17 5765.38 134.88 5766" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></svg>
+<div class="t " style="left:152.41px;top:468.14px;font-family:Montserrat,sans-serif;font-weight:400;font-size:16px;line-height:27.2px;color:#fff;white-space:nowrap;" >2026 Commerce Network</div>
+<div class="t " style="left:367.63px;top:468.14px;font-family:Montserrat,sans-serif;font-weight:400;font-size:16px;line-height:27.2px;color:#fff;white-space:nowrap;" >·&nbsp;&nbsp;Dhumbarahi, Nepal</div>
+<div class="t " style="left:548.73px;top:468.16px;font-family:Montserrat,sans-serif;font-weight:400;font-size:16px;line-height:27.2px;color:#fff;white-space:nowrap;" >·&nbsp;&nbsp;202-280-7060</div>
+<span class="a" style="left:689px;top:482px;width:2px;height:2px;border-radius:50%;background:#fff"></span>
+<div class="t pp" style="left:722.08px;top:467.64px;font-family:Montserrat,sans-serif;font-weight:400;font-size:16px;line-height:27.2px;color:#fff;white-space:nowrap;" ><a href="#top">Privacy Policy</a></div>
+<span class="a" style="left:722px;top:499px;width:109px;height:1px;background:#fff"></span>
+<a class="soc" href="#cta" aria-label="LinkedIn" style="left:1580px;top:462px;width:40px;height:40px;"><svg viewBox="1580 5749 40 40" fill="none"><path d="M1593.81 5761C1592.72 5761 1592 5761.75 1592 5762.73C1592 5763.69 1592.69 5764.47 1593.76 5764.47C1594.91 5764.47 1595.63 5763.69 1595.6 5762.73C1595.6 5761.75 1594.91 5761 1593.81 5761ZM1604.05 5765.59C1602.21 5765.59 1601.09 5766.65 1600.64 5767.4H1600.59L1600.43 5765.83H1597.47C1597.49 5766.84 1597.55 5768.01 1597.55 5769.4V5777H1600.96V5770.57C1600.96 5770.25 1600.99 5769.93 1601.07 5769.69C1601.33 5769.05 1601.89 5768.39 1602.83 5768.39C1604.08 5768.39 1604.56 5769.37 1604.56 5770.81V5777H1608V5770.41C1608 5767.11 1606.29 5765.59 1604.05 5765.59ZM1592.08 5765.83V5777H1595.49V5765.83H1592.08Z" fill="currentColor"/></svg></a>
+<a class="soc" href="#cta" aria-label="Facebook" style="left:1640px;top:462px;width:40px;height:40px;"><svg viewBox="1640 5749 40 40" fill="none"><path d="M1661.5 5764H1664V5761H1661.5C1659.57 5761 1658 5762.57 1658 5764.5V5766H1656V5769H1658V5777H1661V5769H1663.5L1664 5766H1661V5764.5C1661 5764.23 1661.23 5764 1661.5 5764Z" fill="currentColor"/></svg></a>
+<a class="soc" href="#cta" aria-label="Instagram" style="left:1700px;top:462px;width:40px;height:40px;"><svg viewBox="1700 5749 40 40" fill="none"><path d="M1720 5761C1717.82 5761 1717.55 5761.01 1716.7 5761.05C1715.85 5761.09 1715.27 5761.22 1714.76 5761.42C1714.23 5761.62 1713.74 5761.94 1713.34 5762.34C1712.94 5762.74 1712.62 5763.23 1712.42 5763.76C1712.22 5764.27 1712.09 5764.85 1712.05 5765.7C1712.01 5766.55 1712 5766.82 1712 5769C1712 5771.17 1712.01 5771.44 1712.05 5772.3C1712.09 5773.15 1712.22 5773.73 1712.42 5774.24C1712.62 5774.77 1712.94 5775.26 1713.34 5775.65C1713.74 5776.06 1714.23 5776.38 1714.76 5776.58C1715.27 5776.77 1715.85 5776.91 1716.7 5776.95C1717.55 5776.99 1717.82 5777 1720 5777C1722.17 5777 1722.44 5776.99 1723.3 5776.95C1724.15 5776.91 1724.73 5776.77 1725.24 5776.58C1725.77 5776.38 1726.26 5776.06 1726.65 5775.65C1727.06 5775.26 1727.38 5774.77 1727.58 5774.24C1727.77 5773.73 1727.91 5773.15 1727.95 5772.3C1727.99 5771.44 1728 5771.17 1728 5769C1728 5766.82 1727.99 5766.55 1727.95 5765.7C1727.91 5764.85 1727.77 5764.27 1727.58 5763.76C1727.38 5763.23 1727.06 5762.74 1726.65 5762.34C1726.26 5761.93 1725.77 5761.62 1725.24 5761.42C1724.73 5761.22 1724.15 5761.09 1723.3 5761.05C1722.44 5761.01 1722.17 5761 1720 5761ZM1720 5762.44C1722.13 5762.44 1722.39 5762.45 1723.23 5762.49C1724.01 5762.52 1724.44 5762.65 1724.72 5762.76C1725.07 5762.89 1725.38 5763.1 1725.64 5763.36C1725.91 5763.62 1726.11 5763.93 1726.24 5764.28C1726.35 5764.56 1726.48 5764.99 1726.51 5765.76C1726.55 5766.61 1726.56 5766.86 1726.56 5769C1726.56 5771.13 1726.55 5771.39 1726.51 5772.23C1726.47 5773.01 1726.34 5773.44 1726.23 5773.72C1726.08 5774.09 1725.91 5774.36 1725.63 5774.64C1725.37 5774.9 1725.05 5775.11 1724.71 5775.24C1724.43 5775.35 1724 5775.48 1723.22 5775.51C1722.37 5775.55 1722.12 5775.56 1719.98 5775.56C1717.84 5775.56 1717.59 5775.55 1716.74 5775.51C1715.96 5775.47 1715.53 5775.34 1715.25 5775.23C1714.87 5775.08 1714.61 5774.91 1714.33 5774.63C1714.05 5774.35 1713.87 5774.08 1713.73 5773.71C1713.62 5773.43 1713.49 5773 1713.45 5772.22C1713.42 5771.38 1713.41 5771.12 1713.41 5768.99C1713.41 5766.86 1713.42 5766.6 1713.45 5765.75C1713.49 5764.97 1713.62 5764.54 1713.73 5764.26C1713.87 5763.88 1714.05 5763.62 1714.33 5763.34C1714.61 5763.06 1714.87 5762.88 1715.25 5762.74C1715.53 5762.63 1715.95 5762.5 1716.73 5762.46C1717.58 5762.43 1717.83 5762.42 1719.97 5762.42L1720 5762.44ZM1720 5764.89C1719.46 5764.89 1718.93 5765 1718.43 5765.21C1717.93 5765.41 1717.48 5765.71 1717.09 5766.1C1716.71 5766.48 1716.41 5766.93 1716.2 5767.43C1716 5767.93 1715.89 5768.46 1715.89 5769C1715.89 5769.54 1716 5770.07 1716.2 5770.57C1716.41 5771.07 1716.71 5771.52 1717.09 5771.9C1717.48 5772.29 1717.93 5772.59 1718.43 5772.79C1718.93 5773 1719.46 5773.11 1720 5773.11C1720.54 5773.11 1721.07 5773 1721.57 5772.79C1722.07 5772.59 1722.52 5772.29 1722.9 5771.9C1723.28 5771.52 1723.59 5771.07 1723.79 5770.57C1724 5770.07 1724.11 5769.54 1724.11 5769C1724.11 5768.46 1724 5767.93 1723.79 5767.43C1723.59 5766.93 1723.28 5766.48 1722.9 5766.1C1722.52 5765.71 1722.07 5765.41 1721.57 5765.21C1721.07 5765 1720.54 5764.89 1720 5764.89ZM1720 5771.67C1718.53 5771.67 1717.33 5770.47 1717.33 5769C1717.33 5767.53 1718.53 5766.33 1720 5766.33C1721.47 5766.33 1722.67 5767.53 1722.67 5769C1722.67 5770.47 1721.47 5771.67 1720 5771.67ZM1725.23 5764.73C1725.23 5764.98 1725.13 5765.23 1724.95 5765.41C1724.77 5765.59 1724.52 5765.69 1724.27 5765.69C1724.14 5765.69 1724.02 5765.67 1723.9 5765.62C1723.79 5765.57 1723.68 5765.5 1723.59 5765.41C1723.5 5765.32 1723.43 5765.21 1723.38 5765.1C1723.33 5764.98 1723.31 5764.86 1723.31 5764.73C1723.31 5764.6 1723.33 5764.48 1723.38 5764.36C1723.43 5764.25 1723.5 5764.14 1723.59 5764.05C1723.68 5763.96 1723.79 5763.89 1723.9 5763.84C1724.02 5763.8 1724.14 5763.77 1724.27 5763.77C1724.8 5763.77 1725.23 5764.2 1725.23 5764.73Z" fill="currentColor"/></svg></a>
+<a class="soc" href="#cta" aria-label="Email" style="left:1760px;top:462px;width:40px;height:40px;"><svg viewBox="1760 5749 40 40" fill="none"><path d="M1788 5764.2C1788 5763.32 1787.28 5762.6 1786.4 5762.6H1773.6C1772.72 5762.6 1772 5763.32 1772 5764.2V5773.8C1772 5774.68 1772.72 5775.4 1773.6 5775.4H1786.4C1787.28 5775.4 1788 5774.68 1788 5773.8V5764.2ZM1786.4 5764.2L1780 5768.2L1773.6 5764.2H1786.4ZM1786.4 5773.8H1773.6V5765.8L1780 5769.8L1786.4 5765.8V5773.8Z" fill="currentColor"/></svg></a>
+<p class="t " style="left:119.08px;top:533.62px;font-family:Montserrat,sans-serif;font-weight:400;font-size:16px;line-height:27.2px;color:#fff;width:779px;" >NetSuite, QuickBooks, Amazon, Walmart, and Shopify are trademarks of their respective owners and are used here only to describe supported integrations.</p>
+</footer>
+</div></div>
+<script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var stage=document.getElementById('stage'),wrap=document.getElementById('wrap'),S=1;
+  function fit(){S=window.innerWidth/1920;stage.style.transform='scale('+S+')';wrap.style.height=Math.ceil(5935*S)+'px'}
+  addEventListener('resize',fit);fit();
+
+  /* reveal on scroll */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(e){reduce?e.classList.add('in'):io.observe(e)});
+
+  /* stat counters */
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var to=+e.target.dataset.to,suf=e.target.dataset.suf,t0=performance.now();
+    (function k(n){var p=Math.min(1,(n-t0)/1400);e.target.textContent=Math.round(to*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(k)})(t0)})},{threshold:.6});
+  if(!reduce)document.querySelectorAll('[data-to]').forEach(function(e){cio.observe(e)});
+
+  var NS='http://www.w3.org/2000/svg';
+  function mk(tag,at,parent){var n=document.createElementNS(NS,tag);for(var k in at)n.setAttribute(k,at[k]);parent.appendChild(n);return n}
+  function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+
+  /* EDI: data leaves the hub and runs out to each partner icon */
+  var edi=document.getElementById('ediSvg'),eg=document.getElementById('ediDots');
+  var lines=[].slice.call(edi.querySelectorAll('.ln'));
+  var routes=[].slice.call(document.querySelectorAll('.pnode')).map(function(nd,i){
+    var cx=+nd.dataset.cx,cy=+nd.dataset.cy,best={d:1e12};
+    lines.forEach(function(p){var L=p.getTotalLength();for(var s=0;s<=L;s+=1.5){var q=p.getPointAtLength(s),d=(q.x-cx)*(q.x-cx)+(q.y-cy)*(q.y-cy);if(d<best.d)best={d:d,p:p,s:s,L:L}}});
+    var p0=best.p.getPointAtLength(0),p1=best.p.getPointAtLength(best.L);
+    var from=Math.abs(p0.x-960)<Math.abs(p1.x-960)?0:best.L;
+    return {nd:nd,p:best.p,from:from,to:best.s,halo:mk('circle',{r:9,fill:'#494CAD',opacity:0},eg),dot:mk('circle',{r:4,fill:'#494CAD',opacity:0},eg),off:i*.42,hit:false};
+  });
+  var EP=3.4,TRAVEL=1.9;
+
+  /* PO cycle: dot runs the dashed ring; each badge it reaches lights its step */
+  var cyDot=document.getElementById('cyDot'),cyHalo=document.getElementById('cyHalo');
+  var CC={x:963,y:2517,r:260},bdgs=[].slice.call(document.querySelectorAll('.bdg')),pcs=[].slice.call(document.querySelectorAll('.pc'));
+  var bAng=bdgs.map(function(b){var x=parseFloat(b.style.left)+34.7,y=parseFloat(b.style.top)+1865+24.5;return Math.atan2(y-CC.y,x-CC.x)});
+  function setStep(s){bdgs.forEach(function(b){b.classList.toggle('act',+b.dataset.s===s)});pcs.forEach(function(c){c.classList.toggle('act',+c.dataset.s===s)})}
+
+  /* Why: dot orbits the ring; the icon it hits turns active */
+  var whyDot=document.getElementById('whyDot'),whyHalo=document.getElementById('whyHalo');
+  var WC={x:697,y:3605,r:274.5},nodes=[].slice.call(document.querySelectorAll('.node')),labs=[].slice.call(document.querySelectorAll('.nlab'));
+  var nAng=nodes.map(function(n){var x=parseFloat(n.style.left)+32,y=parseFloat(n.style.top)+3093+32;return Math.atan2(y-WC.y,x-WC.x)});
+  var HALF=Math.asin(32/WC.r);
+  function setNode(i){nodes.forEach(function(n){n.classList.toggle('act',+n.dataset.n===i)});labs.forEach(function(l){var on=+l.dataset.n===i;l.classList.toggle('act',on);l.style.fontWeight=on?700:500})}
+  setNode(1);
+  function norm(a){a%=2*Math.PI;return a<0?a+2*Math.PI:a}
+  function hitIndex(theta,angs,half){for(var i=0;i<angs.length;i++){if(norm(theta-(angs[i]-half))<2*half)return i}return -1}
+
+  if(reduce)return;
+  var t0=performance.now(),lastStep=-1,lastNode=1;
+  function frame(now){
+    var t=(now-t0)/1000;
+    routes.forEach(function(r){
+      var ph=((t-r.off)%EP+EP)%EP;
+      if(ph<TRAVEL){var u=ease(ph/TRAVEL),q=r.p.getPointAtLength(r.from+(r.to-r.from)*u);
+        var o=ph<.15?ph/.15:(ph>TRAVEL-.2?(TRAVEL-ph)/.2:1);
+        r.dot.setAttribute('cx',q.x);r.dot.setAttribute('cy',q.y);r.halo.setAttribute('cx',q.x);r.halo.setAttribute('cy',q.y);
+        r.dot.setAttribute('opacity',o);r.halo.setAttribute('opacity',o*.2);r.hit=false}
+      else{r.dot.setAttribute('opacity',0);r.halo.setAttribute('opacity',0);
+        if(!r.hit){r.hit=true;r.nd.classList.remove('ping');void r.nd.offsetWidth;r.nd.classList.add('ping')}}
+    });
+    var ca=-Math.PI/2-.35+t*(2*Math.PI/12),cx=CC.x+CC.r*Math.cos(ca),cy=CC.y+CC.r*Math.sin(ca);
+    cyDot.setAttribute('cx',cx);cyDot.setAttribute('cy',cy);cyHalo.setAttribute('cx',cx);cyHalo.setAttribute('cy',cy);
+    var hs=hitIndex(ca,bAng,Math.asin(30/CC.r));if(hs>=0&&hs!==lastStep){lastStep=hs;setStep(hs)}
+    var wa=nAng[1]-.45+t*(2*Math.PI/14),wx=WC.x+WC.r*Math.cos(wa),wy=WC.y+WC.r*Math.sin(wa);
+    whyDot.setAttribute('cx',wx);whyDot.setAttribute('cy',wy);whyHalo.setAttribute('cx',wx);whyHalo.setAttribute('cy',wy);
+    var hn=hitIndex(wa,nAng,HALF);if(hn>=0&&hn!==lastNode){lastNode=hn;setNode(hn)}
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+(function(){
+  /* FAQ accordion */
+  var fq=[].slice.call(document.querySelectorAll('.faq')),cb=document.getElementById('collapse');
+  function sync(){var all=fq.every(function(f){return f.classList.contains('closed')});cb.textContent=all?'EXPAND ALL':'COLLAPSE ALL'}
+  fq.forEach(function(f){var b=f.querySelector('.q');b.addEventListener('click',function(){var c=f.classList.toggle('closed');b.setAttribute('aria-expanded',!c);sync()})});
+  cb.addEventListener('click',function(){var all=fq.every(function(f){return f.classList.contains('closed')});fq.forEach(function(f){f.classList.toggle('closed',!all);f.querySelector('.q').setAttribute('aria-expanded',all)});sync()});
+  /* in-page links */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href'),t=id.length>1&&document.querySelector(id);e.preventDefault();if(t)window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY,behavior:'smooth'});
+    if(a.classList.contains('nl')){document.querySelectorAll('.nl').forEach(function(n){n.classList.remove('on')});a.classList.add('on')}})});
+})();
+</script>
+</body>
+</html>
