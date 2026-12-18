@@ -29,7 +29,7 @@ body{font-family:Montserrat,sans-serif;-webkit-font-smoothing:antialiased;text-r
 .t i{font-style:italic;font-weight:500}
 img{display:block}
 .ic{position:absolute;overflow:visible}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){*:not(.glow-orbit):not(.glow),*:not(.glow-orbit):not(.glow)::before,*:not(.glow-orbit):not(.glow)::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -55,12 +55,12 @@ img{display:block}
 .h1{font:700 60px/78px Montserrat,sans-serif;letter-spacing:-.6px;text-transform:uppercase;text-align:center;background:linear-gradient(90deg,#6C52E4 0%,#494CAD 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:up .9s cubic-bezier(.2,.7,.2,1) both}
 .h1 .dk{-webkit-text-fill-color:#212529;color:#212529}
 @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-.glow-orbit{position:absolute;pointer-events:none;animation:orbit 18s linear infinite}
-.glow-orbit.o2{animation-duration:22s;animation-direction:reverse}
+.glow-orbit{position:absolute;pointer-events:none;animation:orbit 12s linear infinite}
+.glow-orbit.o2{animation-duration:15s;animation-direction:reverse}
 .glow{width:100%;height:100%;border-radius:50%;filter:blur(50px);animation:breathe 9s ease-in-out infinite}
 .g1{background:radial-gradient(50% 50% at 50% 50%,rgba(73,76,173,.175) 0%,rgba(73,76,173,.245) 35%,rgba(73,76,173,.07) 75%,rgba(73,76,173,0) 100%)}
 .g2{background:radial-gradient(50% 50% at 50% 50%,rgba(86,58,200,.1875) 0%,rgba(86,58,200,.2625) 35%,rgba(86,58,200,.075) 75%,rgba(86,58,200,0) 100%);animation-delay:-4s}
-@keyframes orbit{from{transform:rotate(0deg) translateX(60px) rotate(0deg)}to{transform:rotate(360deg) translateX(60px) rotate(-360deg)}}
+@keyframes orbit{from{transform:rotate(0deg) translateX(170px) rotate(0deg)}to{transform:rotate(360deg) translateX(170px) rotate(-360deg)}}
 @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
 .float{position:absolute;animation:floaty var(--t,6s) ease-in-out infinite}
 .float img{transform-origin:0 0}
