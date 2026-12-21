@@ -31,8 +31,248 @@ img{display:block}
 .ic{position:absolute;overflow:visible}
 @media (prefers-reduced-motion:reduce){*:not(.glow-orbit):not(.glow),*:not(.glow-orbit):not(.glow)::before,*:not(.glow-orbit):not(.glow)::after{animation:none!important;transition:none!important}}
 </style>
+
+<style>
+/* ===== mobile and tablet layout (below 1100px) ===== */
+#m{display:none}
+@media (max-width:1099.98px){
+  #wrap{display:none!important}
+  #m{display:block;color:#333;font-family:Montserrat,sans-serif;overflow-x:hidden}
+}
+#m *{box-sizing:border-box}
+#m img{max-width:100%}
+#m .mc{width:100%;max-width:720px;margin:0 auto;padding:0 20px}
+#m section{position:relative;padding:56px 0}
+#m h2.mh2{margin:0 0 12px;font:700 28px/1.3 Montserrat,sans-serif;letter-spacing:.5px;color:var(--brand);text-align:center}
+#m h2.mh2 i{font-style:italic;font-weight:500}
+#m .msub{margin:0 auto 28px;max-width:520px;text-align:center;font:400 16px/1.6 Montserrat,sans-serif;color:#333}
+/* header */
+#m .mhead{position:sticky;top:0;z-index:50;background:rgba(243,245,251,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(73,76,173,.1)}
+#m .mbar{display:flex;align-items:center;justify-content:space-between;height:68px}
+#m .mlogo img{width:132px;height:auto;display:block}
+#m .mburger{all:unset;cursor:pointer;width:44px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border-radius:10px}
+#m .mburger i{display:block;width:24px;height:2px;border-radius:2px;background:var(--brand);transition:transform .3s,opacity .3s}
+#m .mhead.open .mburger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#m .mhead.open .mburger i:nth-child(2){opacity:0}
+#m .mhead.open .mburger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+#m .mnav{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s cubic-bezier(.2,.7,.2,1)}
+#m .mhead.open .mnav{grid-template-rows:1fr}
+#m .mnav>div{overflow:hidden}
+#m .mnav a.ml{display:block;padding:14px 20px;font:500 17px/1.2 Montserrat,sans-serif;color:#1A1A1A;text-decoration:none;border-top:1px solid rgba(73,76,173,.08)}
+#m .mnav a.ml:active{color:var(--brand)}
+#m .mnav .btn{margin:12px 20px 18px;height:50px}
+/* hero */
+#m .mhero{padding:36px 0 64px;text-align:center;overflow:hidden}
+#m .mh1{margin:0;font:700 34px/1.25 Montserrat,sans-serif;letter-spacing:-.3px;text-transform:uppercase;background:linear-gradient(90deg,#6C52E4 0%,#494CAD 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+#m .mh1 .mnw{font-weight:inherit;white-space:nowrap}
+#m .mh1 span{-webkit-text-fill-color:#212529;color:#212529}
+#m .mtag{margin:14px 0 0;font:italic 500 18px/1.4 Montserrat,sans-serif;color:var(--brand)}
+#m .mlead{margin:18px auto 0;max-width:520px;font:400 16px/1.65 Montserrat,sans-serif;color:#333}
+#m .mbtns{position:relative;display:flex;flex-direction:column;gap:14px;margin:28px auto 0;max-width:380px}
+#m .mbtns .btn{position:relative;z-index:1;height:56px;font-size:15px;letter-spacing:1.6px}
+#m .mglow{position:absolute;left:50%;top:50%;width:300px;height:220px;margin:-110px 0 0 -150px;pointer-events:none;z-index:0;animation:morbit 6000ms linear infinite}
+#m .mglow.o2{animation-name:morbit2}
+#m .mglow i{display:block;width:100%;height:100%;border-radius:50%;filter:blur(40px);animation:breathe 9s ease-in-out infinite}
+#m .mglow.o1 i{background:radial-gradient(50% 50% at 50% 50%,rgba(73,76,173,.22) 0%,rgba(73,76,173,.28) 35%,rgba(73,76,173,.08) 75%,rgba(73,76,173,0) 100%)}
+#m .mglow.o2 i{background:radial-gradient(50% 50% at 50% 50%,rgba(86,58,200,.22) 0%,rgba(86,58,200,.3) 35%,rgba(86,58,200,.08) 75%,rgba(86,58,200,0) 100%);animation-delay:-4s}
+#m .mlogos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 26px;margin:44px auto 0;max-width:560px}
+#m .mlogos .mf{animation:floaty var(--t,6s) ease-in-out infinite}
+#m .mlogos img{display:block;height:auto}
+/* edi hub */
+#m .mhub{position:relative;width:300px;height:300px;margin:8px auto 36px}
+#m .mcore{position:absolute;left:50%;top:50%;width:108px;height:104px;margin:-52px 0 0 -54px;border-radius:14px;background:#fff;box-shadow:inset 0 0 0 1px var(--brand),0 10px 26px -10px rgba(73,76,173,.35);z-index:3;display:flex;align-items:center;justify-content:center}
+#m .mcore img{width:100px;height:auto;border-radius:12px}
+#m .mcore::after{content:"";position:absolute;inset:0;border-radius:14px;box-shadow:0 0 0 1.5px var(--brand);animation:ring 2.6s ease-out infinite}
+#m .mspoke{position:absolute;left:50%;top:50%;width:0;height:0;transform:rotate(var(--a))}
+#m .mline{position:absolute;left:54px;top:-.5px;width:62px;height:1px;background:rgba(73,76,173,.35)}
+#m .mdot{position:absolute;left:54px;top:-3.5px;width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 5px rgba(73,76,173,.15);opacity:0;animation:mtravel 3.4s ease-in-out infinite;animation-delay:var(--dl)}
+#m .mpn{position:absolute;left:116px;top:-20px;width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 4px 8px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center;transform:rotate(calc(-1 * var(--a)));z-index:2}
+#m .mpn img{animation:mbeat 3.4s ease-in-out infinite;animation-delay:var(--dl)}
+@keyframes mtravel{0%{opacity:0;transform:translateX(0)}6%{opacity:1}52%{opacity:1;transform:translateX(56px)}58%,100%{opacity:0;transform:translateX(56px)}}
+/* heartbeat: lub, dub, rest; lands when the dot arrives */
+@keyframes mbeat{0%,56%{transform:scale(1)}62%{transform:scale(1.3)}68%{transform:scale(1)}74%{transform:scale(1.18)}82%,100%{transform:scale(1)}}
+#m .mcards{display:grid;grid-template-columns:1fr;gap:16px}
+#m .mecard{position:relative;padding:22px 20px;border-radius:24px;box-shadow:inset 0 0 0 1px #C2C2C2;transition:background .35s,box-shadow .35s,transform .35s}
+#m .mecard:hover,#m .mecard:active{background:#fff;box-shadow:0 18px 40px -12px rgba(73,76,173,.28)}
+#m .meic{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 4px 4px rgba(0,0,0,.2)}
+#m .meic svg{width:24px;height:24px}
+#m .mecard h3{margin:16px 0 8px;font:700 20px/1.35 Montserrat,sans-serif;color:#1A1A1A}
+#m .mecard p{margin:0 0 16px;font:400 16px/1.6 Montserrat,sans-serif;color:#333}
+#m .mlnk{display:inline-flex;align-items:center;gap:10px;font:500 13px/1.2 Montserrat,sans-serif;letter-spacing:1.6px;color:var(--brand);text-decoration:none}
+#m .mlnk svg{width:16px;height:16px}
+/* order cycle */
+#m .mcycle{background:#fff}
+#m .msteps{position:relative;list-style:none;margin:0;padding:0 0 0 58px;display:flex;flex-direction:column;gap:22px}
+#m .mtrack{position:absolute;left:21px;top:20px;bottom:20px;width:2px;background:repeating-linear-gradient(to bottom,var(--brand) 0 8px,transparent 8px 16px);opacity:.5}
+#m .mrun{position:absolute;left:15px;top:0;width:14px;height:14px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 6px rgba(73,76,173,.18);transition:transform 1s cubic-bezier(.65,0,.35,1);z-index:1;opacity:.55}
+#m .mstep{position:relative}
+#m .mbdg{position:absolute;left:-58px;top:16px;width:44px;height:34px;box-shadow:0 0 0 4px #fff;border-radius:17px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font:700 16px/1 Montserrat,sans-serif;z-index:3;transition:transform .4s,box-shadow .4s}
+#m .mpc{display:flex;flex-wrap:wrap;gap:14px;padding:18px;background:#fff;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.1);transform-origin:center;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+#m .mpic{display:flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;border-radius:50%;background:#E3E7F6;transition:background .4s}
+#m .mpic svg{width:22px;height:22px}
+#m .mpt{flex:1 1 180px;min-width:0}
+#m .mpt h3{margin:0 0 6px;font:700 19px/1.3 Montserrat,sans-serif;color:var(--brand)}
+#m .mpt p{margin:0;font:400 15px/1.6 Montserrat,sans-serif;color:#333}
+#m .mpx{flex:1 1 100%;display:flex;align-items:center;padding-top:12px;border-top:1px solid #E6E8F2}
+#m .mchips{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+#m .mchip{width:auto;height:34px}
+#m .mdoc{width:auto;height:72px}
+#m .mwm{width:auto;height:26px}
+#m .mstep.act .mpc{transform:scale(1.03);box-shadow:0 22px 46px rgba(73,76,173,.26)}
+#m .mstep.act .mpic{background:var(--brand)}
+#m .mstep.act .mpic path{stroke:#fff}
+#m .mstep.act .mbdg{transform:scale(1.12);box-shadow:0 0 0 7px rgba(73,76,173,.16)}
+/* why */
+#m .mwhys{display:grid;grid-template-columns:1fr;gap:14px}
+#m .mwhy{padding:20px;border-radius:18px;background:#fff;box-shadow:0 6px 18px -8px rgba(73,76,173,.2);transition:background .45s,color .45s,transform .45s}
+#m .mwic{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:#E3E7F6;color:var(--brand);transition:background .45s,color .45s}
+#m .mwic svg{width:26px;height:26px}
+#m .mwhy h3{margin:14px 0 6px;font:700 19px/1.35 Poppins,sans-serif;color:#1A1A1A;transition:color .45s}
+#m .mwhy p{margin:0;font:400 15px/1.7 Poppins,sans-serif;color:#333;transition:color .45s}
+#m .mwhy.act{background:var(--brand);transform:translateY(-3px)}
+#m .mwhy.act h3,#m .mwhy.act p{color:#fff}
+#m .mwhy.act .mwic{background:rgba(255,255,255,.16);color:#fff}
+#m .mstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+#m .mstat{padding:16px 8px;border-radius:10px;background:#fff;text-align:center}
+#m .mstat b{display:block;font:700 26px/1.2 Montserrat,sans-serif;color:var(--brand)}
+#m .mstat span{display:block;margin-top:6px;font:500 12px/1.35 Montserrat,sans-serif;color:#333}
+/* faq */
+#m .mfaqsec{background:#E3E7F6}
+#m .mfaqhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}
+#m .mfaqhead h2{margin:0;font:700 28px/1.3 Montserrat,sans-serif;color:#333}
+#m .mfaqhead h2 i{font-style:italic;font-weight:500}
+#m .mfaqhead .btn{height:46px;padding:0 18px;font-size:13px;letter-spacing:1.4px}
+#m .mfaqs{display:flex;flex-direction:column;gap:14px}
+#m .mfaq .q{padding:18px 18px 0;font-size:16px;line-height:1.5;gap:12px}
+#m .mfaq .an p{padding:10px 18px 18px;font-size:15px;line-height:1.6}
+#m .mfaq.closed .an p{padding-top:0;padding-bottom:18px}
+/* cta */
+#m .mcta{position:relative;overflow:hidden;padding:36px 22px;border-radius:24px;background:var(--brand);color:#fff;text-align:center}
+#m .mcta::before{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.1)}
+#m .mcta h2{position:relative;margin:0;font:700 26px/1.3 Montserrat,sans-serif;color:#fff}
+#m .mcta h2 i{font-style:italic;font-weight:500}
+#m .mcta p{position:relative;margin:14px 0 0;font:400 16px/1.6 Montserrat,sans-serif}
+#m .mcta .mbtns{margin-top:24px}
+#m .mrocket{position:relative;display:block;width:110px;height:110px;margin:0 auto 10px;animation:rocket 4.6s ease-in-out infinite}
+#m .mcontact{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:26px;font:500 15px/1.3 Montserrat,sans-serif}
+#m .mcontact a{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+#m .mcontact svg{width:22px;height:22px;flex:none}
+/* footer */
+#m .mfoot{background:var(--brand);color:#fff;padding:44px 0 30px}
+#m .mfoot .mflogo{width:170px;height:auto;display:block}
+#m .mfoot p{margin:16px 0 0;font:400 15px/1.7 Montserrat,sans-serif}
+#m .mfcols{display:grid;grid-template-columns:1fr 1fr;gap:26px 16px;margin-top:32px}
+#m .mfcols h4{margin:0 0 12px;font:700 17px/1.3 Montserrat,sans-serif;letter-spacing:.5px}
+#m .mfcols a{display:block;padding:5px 0;color:#fff;text-decoration:none;font:500 15px/1.5 Montserrat,sans-serif}
+#m .mfbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.6);font:400 14px/1.6 Montserrat,sans-serif}
+#m .mfbar svg{width:20px;height:20px}
+#m .mfbar a{color:#fff}
+#m .msocs{display:flex;gap:12px;margin-top:18px}
+#m .msoc{position:relative;display:block;width:40px;height:40px;border-radius:8px;box-shadow:inset 0 0 0 1px #fff;color:#fff;transition:background .25s,color .25s}
+#m .msoc svg{position:absolute;inset:0;width:40px;height:40px}
+#m .msoc:active,#m .msoc:hover{background:#fff;color:var(--brand)}
+#m .mtm{font-size:13px!important;opacity:.85}
+@media (min-width:640px){
+  #m .mh1{font-size:46px}
+  #m .mbtns{flex-direction:row;max-width:none;justify-content:center}
+  #m .mbtns .btn{padding:0 26px}
+  #m .mcards,#m .mwhys{grid-template-columns:1fr 1fr}
+  #m h2.mh2{font-size:34px}
+  #m .mhub{width:360px;height:360px}
+  #m .mline{width:86px}#m .mpn{left:140px}
+  @keyframes mtravel{0%{opacity:0;transform:translateX(0)}6%{opacity:1}52%{opacity:1;transform:translateX(80px)}58%,100%{opacity:0;transform:translateX(80px)}}
+  #m .mfcols{grid-template-columns:repeat(3,1fr)}
+}
+@keyframes morbit{0.0%{transform:translate(70.0px,0.0px)}2.778%{transform:translate(68.9px,3.8px)}5.556%{transform:translate(65.8px,7.5px)}8.333%{transform:translate(60.6px,11.0px)}11.111%{transform:translate(53.6px,14.1px)}13.889%{transform:translate(45.0px,16.9px)}16.667%{transform:translate(35.0px,19.1px)}19.444%{transform:translate(23.9px,20.7px)}22.222%{transform:translate(12.2px,21.7px)}25.0%{transform:translate(0.0px,22.0px)}27.778%{transform:translate(-12.2px,21.7px)}30.556%{transform:translate(-23.9px,20.7px)}33.333%{transform:translate(-35.0px,19.1px)}36.111%{transform:translate(-45.0px,16.9px)}38.889%{transform:translate(-53.6px,14.1px)}41.667%{transform:translate(-60.6px,11.0px)}44.444%{transform:translate(-65.8px,7.5px)}47.222%{transform:translate(-68.9px,3.8px)}50.0%{transform:translate(-70.0px,0.0px)}52.778%{transform:translate(-68.9px,-3.8px)}55.556%{transform:translate(-65.8px,-7.5px)}58.333%{transform:translate(-60.6px,-11.0px)}61.111%{transform:translate(-53.6px,-14.1px)}63.889%{transform:translate(-45.0px,-16.9px)}66.667%{transform:translate(-35.0px,-19.1px)}69.444%{transform:translate(-23.9px,-20.7px)}72.222%{transform:translate(-12.2px,-21.7px)}75.0%{transform:translate(-0.0px,-22.0px)}77.778%{transform:translate(12.2px,-21.7px)}80.556%{transform:translate(23.9px,-20.7px)}83.333%{transform:translate(35.0px,-19.1px)}86.111%{transform:translate(45.0px,-16.9px)}88.889%{transform:translate(53.6px,-14.1px)}91.667%{transform:translate(60.6px,-11.0px)}94.444%{transform:translate(65.8px,-7.5px)}97.222%{transform:translate(68.9px,-3.8px)}100.0%{transform:translate(70.0px,-0.0px)}}@keyframes morbit2{0.0%{transform:translate(-70.0px,0.0px)}2.778%{transform:translate(-68.9px,3.8px)}5.556%{transform:translate(-65.8px,7.5px)}8.333%{transform:translate(-60.6px,11.0px)}11.111%{transform:translate(-53.6px,14.1px)}13.889%{transform:translate(-45.0px,16.9px)}16.667%{transform:translate(-35.0px,19.1px)}19.444%{transform:translate(-23.9px,20.7px)}22.222%{transform:translate(-12.2px,21.7px)}25.0%{transform:translate(-0.0px,22.0px)}27.778%{transform:translate(12.2px,21.7px)}30.556%{transform:translate(23.9px,20.7px)}33.333%{transform:translate(35.0px,19.1px)}36.111%{transform:translate(45.0px,16.9px)}38.889%{transform:translate(53.6px,14.1px)}41.667%{transform:translate(60.6px,11.0px)}44.444%{transform:translate(65.8px,7.5px)}47.222%{transform:translate(68.9px,3.8px)}50.0%{transform:translate(70.0px,0.0px)}52.778%{transform:translate(68.9px,-3.8px)}55.556%{transform:translate(65.8px,-7.5px)}58.333%{transform:translate(60.6px,-11.0px)}61.111%{transform:translate(53.6px,-14.1px)}63.889%{transform:translate(45.0px,-16.9px)}66.667%{transform:translate(35.0px,-19.1px)}69.444%{transform:translate(23.9px,-20.7px)}72.222%{transform:translate(12.2px,-21.7px)}75.0%{transform:translate(0.0px,-22.0px)}77.778%{transform:translate(-12.2px,-21.7px)}80.556%{transform:translate(-23.9px,-20.7px)}83.333%{transform:translate(-35.0px,-19.1px)}86.111%{transform:translate(-45.0px,-16.9px)}88.889%{transform:translate(-53.6px,-14.1px)}91.667%{transform:translate(-60.6px,-11.0px)}94.444%{transform:translate(-65.8px,-7.5px)}97.222%{transform:translate(-68.9px,-3.8px)}100.0%{transform:translate(-70.0px,-0.0px)}}
+</style>
 </head>
 <body>
+<div id="m">
+<header class="mhead" id="m-top"><div class="mc mbar">
+<a class="mlogo" href="#m-hero" aria-label="Commerce Network home"><img src="assets/logo-commerce-network.webp" alt="Commerce Network" width="231" height="80"></a>
+<button class="mburger" aria-label="Open menu" aria-expanded="false" aria-controls="m-nav"><i></i><i></i><i></i></button>
+</div>
+<nav class="mnav" id="m-nav" aria-label="Primary"><div>
+<a class="ml" href="#m-hero">Home</a><a class="ml" href="#m-edi">EDI Solutions</a><a class="ml" href="#m-edi">eCommerce Suite</a><a class="ml" href="#m-cycle">Integration Services</a><a class="ml" href="#m-cta">Contact</a>
+<a class="btn btn-login" href="#m-cta">LOG IN</a>
+</div></nav>
+</header>
+
+<section class="mhero" id="m-hero"><div class="mc">
+<h1 class="mh1"><span>The best</span> <b class="mnw">E&#8209;Commerce</b> and EDI Solution</h1>
+<p class="mtag rv">for B2B, B2G, and Government Orders</p>
+<p class="mlead rv">One platform for EDI transactions, online storefronts, and government orders, connected to the accounting and ERP systems a business already runs.</p>
+<div class="mbtns rv">
+<div class="mglow o1" aria-hidden="true"><i></i></div><div class="mglow o2" aria-hidden="true"><i></i></div>
+<a class="btn btn-grad" href="#m-cta">REQUEST A DEMO</a>
+<a class="btn btn-line" href="#m-edi">EXPLORE EDI SERVICES</a>
+</div>
+<div class="mlogos" aria-label="Integrations">
+<span class="mf" style="--t:6.5s"><img src="assets/amazon.webp" alt="Amazon" width="100" height="100" style="width:58px;transform:rotate(-10deg)"></span>
+<span class="mf" style="--t:5.6s"><img src="assets/quickbooks.webp" alt="QuickBooks" width="114" height="100" style="width:62px;transform:rotate(8deg)"></span>
+<span class="mf" style="--t:6.1s"><img src="assets/netsuite.webp" alt="NetSuite" width="100" height="77" style="width:58px;transform:rotate(-8deg)"></span>
+<span class="mf" style="--t:7.2s"><img src="assets/shopify.webp" alt="Shopify" width="100" height="100" style="width:58px;transform:rotate(7deg)"></span>
+<span class="mf" style="--t:7.8s"><img src="assets/tungsten-automation.webp" alt="Tungsten Automation" width="150" height="85" style="width:96px;transform:rotate(-6deg)"></span>
+<span class="mf" style="--t:8.4s"><img src="assets/brand-loader.webp" alt="Integration partner" width="150" height="96" style="width:90px;transform:rotate(6deg)"></span>
+<span class="mf" style="--t:6.8s"><img src="assets/paygen.webp" alt="PayGen" width="180" height="35" style="width:128px"></span>
+</div>
+</div></section>
+
+<section id="m-edi"><div class="mc">
+<h2 class="mh2 rv">EDI integration <i>that handles the whole order</i></h2>
+<p class="msub rv">Work with commercial and government buyers from one place</p>
+<div class="mhub" aria-hidden="true"><div class="mcore"><img src="assets/cn-mark-hub.webp" alt=""></div><div class="mspoke" style="--a:-90deg;--dl:0.00s"><i class="mline"></i><i class="mdot"></i><span class="mpn"><img src="assets/gsa.webp" alt="GSA" width="24" height="20" style="width:24px;height:20px"></span></div><div class="mspoke" style="--a:-45deg;--dl:-0.42s"><i class="mline"></i><i class="mdot"></i><span class="mpn"><img src="assets/dla-seal.webp" alt="DLA" width="24" height="30" style="width:24px;height:30px"></span></div><div class="mspoke" style="--a:0deg;--dl:-0.84s"><i class="mline"></i><i class="mdot"></i><span class="mpn"><img src="assets/quickbooks-sm.webp" alt="QuickBooks" width="24" height="21" style="width:24px;height:21px"></span></div><div class="mspoke" style="--a:45deg;--dl:-1.26s"><i class="mline"></i><i class="mdot"></i><span class="mpn"><img src="assets/netsuite-sm.webp" alt="NetSuite" width="24" height="18" style="width:24px;height:18px"></span></div><div class="mspoke" style="--a:90deg;--dl:-1.68s"><i class="mline"></i><i class="mdot"></i><span class="mpn"><img src="assets/gsa.webp" alt="GSA" width="24" height="20" style="width:24px;height:20px"></span></div><div class="mspoke" style="--a:135deg;--dl:-2.10s"><i class="mline"></i><i class="mdot"></i><span class="mpn"><img src="assets/dla-seal.webp" alt="DLA" width="24" height="30" style="width:24px;height:30px"></span></div><div class="mspoke" style="--a:180deg;--dl:-2.52s"><i class="mline"></i><i class="mdot"></i><span class="mpn"><img src="assets/quickbooks-sm.webp" alt="QuickBooks" width="24" height="21" style="width:24px;height:21px"></span></div><div class="mspoke" style="--a:225deg;--dl:-2.94s"><i class="mline"></i><i class="mdot"></i><span class="mpn"><img src="assets/netsuite-sm.webp" alt="NetSuite" width="24" height="18" style="width:24px;height:18px"></span></div></div>
+<div class="mcards"><article class="mecard rv" style="--d:0.00s"><span class="meic"><svg viewBox="148 1156 24 24" fill="none" aria-hidden="true"><path d="M155.94 1171.26C155.85 1171.26 155.77 1171.25 155.68 1171.21C154.87 1170.91 154.19 1170.32 153.76 1169.55C152.76 1167.75 153.38 1165.4 155.13 1164.31L157.47 1162.86C158.33 1162.33 159.34 1162.17 160.3 1162.42C161.26 1162.67 162.07 1163.3 162.56 1164.18C163.56 1165.98 162.94 1168.33 161.19 1169.42L160.93 1169.61C160.59 1169.85 160.12 1169.77 159.88 1169.44C159.64 1169.1 159.72 1168.63 160.05 1168.39L160.36 1168.17C161.48 1167.47 161.86 1166.02 161.25 1164.91C160.96 1164.39 160.49 1164.02 159.93 1163.87C159.37 1163.72 158.78 1163.82 158.27 1164.13L155.93 1165.58C154.85 1166.25 154.47 1167.7 155.08 1168.82C155.33 1169.27 155.73 1169.62 156.21 1169.8C156.6 1169.94 156.8 1170.37 156.65 1170.76C156.54 1171.07 156.25 1171.26 155.94 1171.26Z" fill="#292D32"/><path d="M160.66 1173.65C160.36 1173.65 160.05 1173.61 159.75 1173.53C158.79 1173.28 157.98 1172.65 157.5 1171.77C156.5 1169.97 157.12 1167.62 158.87 1166.53L159.13 1166.34C159.47 1166.1 159.94 1166.18 160.18 1166.51C160.42 1166.85 160.34 1167.32 160.01 1167.56L159.7 1167.78C158.58 1168.48 158.2 1169.93 158.81 1171.04C159.1 1171.56 159.57 1171.93 160.13 1172.08C160.69 1172.23 161.28 1172.13 161.79 1171.82L164.13 1170.37C165.21 1169.7 165.59 1168.25 164.98 1167.13C164.73 1166.68 164.33 1166.33 163.85 1166.15C163.46 1166.01 163.26 1165.58 163.41 1165.19C163.55 1164.8 163.98 1164.6 164.37 1164.75C165.18 1165.05 165.86 1165.64 166.29 1166.41C167.29 1168.21 166.67 1170.56 164.92 1171.65L162.58 1173.1C161.99 1173.46 161.33 1173.65 160.66 1173.65Z" fill="#494CAD"/><path d="M160 1178.75C154.07 1178.75 149.25 1173.93 149.25 1168C149.25 1162.07 154.07 1157.25 160 1157.25C165.93 1157.25 170.75 1162.07 170.75 1168C170.75 1173.93 165.93 1178.75 160 1178.75ZM160 1158.75C154.9 1158.75 150.75 1162.9 150.75 1168C150.75 1173.1 154.9 1177.25 160 1177.25C165.1 1177.25 169.25 1173.1 169.25 1168C169.25 1162.9 165.1 1158.75 160 1158.75Z" fill="#494CAD"/></svg></span><h3>EDI Integration Platform</h3><p>Exchange purchase orders, ship notices, and invoices with your trading partners.</p><a class="mlnk" href="#m-edi">EXPLORE EDI SOLUTIONS<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M7.62 3.95L11.67 8l-4.05 4.05M.33 8h11.22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article><article class="mecard rv" style="--d:0.06s"><span class="meic"><svg viewBox="149 1498 24 24" fill="none" aria-hidden="true"><path d="M171 1520.75H151C150.59 1520.75 150.25 1520.41 150.25 1520C150.25 1519.59 150.59 1519.25 151 1519.25H171C171.41 1519.25 171.75 1519.59 171.75 1520C171.75 1520.41 171.41 1520.75 171 1520.75Z" fill="#494CAD"/><path d="M163.5 1504.23C162.56 1504.23 161.62 1504.05 160.72 1503.69C160.44 1503.58 160.25 1503.3 160.25 1502.99V1499.99C160.25 1499.74 160.37 1499.51 160.58 1499.37C160.79 1499.23 161.05 1499.2 161.28 1499.29C162.71 1499.86 164.29 1499.86 165.72 1499.29C165.95 1499.2 166.21 1499.23 166.42 1499.37C166.63 1499.51 166.75 1499.74 166.75 1499.99V1502.99C166.75 1503.3 166.56 1503.57 166.28 1503.69C165.38 1504.05 164.44 1504.23 163.5 1504.23ZM161.75 1502.47C162.89 1502.82 164.11 1502.82 165.25 1502.47V1501.02C164.1 1501.3 162.9 1501.3 161.75 1501.02V1502.47Z" fill="#494CAD"/><path d="M161 1506.75C160.59 1506.75 160.25 1506.41 160.25 1506V1503C160.25 1502.59 160.59 1502.25 161 1502.25C161.41 1502.25 161.75 1502.59 161.75 1503V1506C161.75 1506.41 161.41 1506.75 161 1506.75Z" fill="#494CAD"/><path d="M169 1520.75H153C152.59 1520.75 152.25 1520.41 152.25 1520V1509C152.25 1506.58 153.58 1505.25 156 1505.25H166C168.42 1505.25 169.75 1506.58 169.75 1509V1520C169.75 1520.41 169.41 1520.75 169 1520.75ZM153.75 1519.25H168.25V1509C168.25 1507.42 167.58 1506.75 166 1506.75H156C154.42 1506.75 153.75 1507.42 153.75 1509V1519.25Z" fill="#494CAD"/><path d="M168.42 1510.75H153.58C153.17 1510.75 152.83 1510.41 152.83 1510C152.83 1509.59 153.17 1509.25 153.58 1509.25H168.42C168.83 1509.25 169.17 1509.59 169.17 1510C169.17 1510.41 168.83 1510.75 168.42 1510.75Z" fill="#494CAD"/><path d="M157.74 1510H156.24V1520H157.74V1510Z" fill="#494CAD"/><path d="M161.74 1510H160.24V1520H161.74V1510Z" fill="#494CAD"/><path d="M165.74 1510H164.24V1520H165.74V1510Z" fill="#494CAD"/></svg></span><h3>Government Orders</h3><p>Answer GSA and FEMA orders without building EDI files by hand.</p><a class="mlnk" href="#m-edi">EXPLORE GOVERNMENT EDI<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M7.62 3.95L11.67 8l-4.05 4.05M.33 8h11.22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article><article class="mecard rv" style="--d:0.12s"><span class="meic"><svg viewBox="1433 1157 24 24" fill="none" aria-hidden="true"><path d="M1451.19 1174.75H1440.54C1439.55 1174.75 1438.6 1174.33 1437.93 1173.6C1437.26 1172.87 1436.92 1171.89 1437 1170.9L1437.83 1160.94C1437.86 1160.63 1437.75 1160.33 1437.54 1160.1C1437.33 1159.87 1437.04 1159.75 1436.73 1159.75H1435C1434.59 1159.75 1434.25 1159.41 1434.25 1159C1434.25 1158.59 1434.59 1158.25 1435 1158.25H1436.74C1437.47 1158.25 1438.16 1158.56 1438.65 1159.09C1438.92 1159.39 1439.12 1159.74 1439.23 1160.13H1451.72C1452.73 1160.13 1453.66 1160.53 1454.34 1161.25C1455.01 1161.98 1455.35 1162.93 1455.27 1163.94L1454.73 1171.44C1454.62 1173.27 1453.02 1174.75 1451.19 1174.75ZM1439.28 1161.62L1438.5 1171.02C1438.45 1171.6 1438.64 1172.15 1439.03 1172.58C1439.42 1173.01 1439.96 1173.24 1440.54 1173.24H1451.19C1452.23 1173.24 1453.17 1172.36 1453.25 1171.32L1453.79 1163.82C1453.83 1163.23 1453.64 1162.67 1453.25 1162.26C1452.86 1161.84 1452.32 1161.61 1451.73 1161.61H1439.28V1161.62Z" fill="#494CAD"/><path d="M1449.25 1179.75C1448.15 1179.75 1447.25 1178.85 1447.25 1177.75C1447.25 1176.65 1448.15 1175.75 1449.25 1175.75C1450.35 1175.75 1451.25 1176.65 1451.25 1177.75C1451.25 1178.85 1450.35 1179.75 1449.25 1179.75ZM1449.25 1177.25C1448.97 1177.25 1448.75 1177.47 1448.75 1177.75C1448.75 1178.03 1448.97 1178.25 1449.25 1178.25C1449.53 1178.25 1449.75 1178.03 1449.75 1177.75C1449.75 1177.47 1449.53 1177.25 1449.25 1177.25Z" fill="#494CAD"/><path d="M1441.25 1179.75C1440.15 1179.75 1439.25 1178.85 1439.25 1177.75C1439.25 1176.65 1440.15 1175.75 1441.25 1175.75C1442.35 1175.75 1443.25 1176.65 1443.25 1177.75C1443.25 1178.85 1442.35 1179.75 1441.25 1179.75ZM1441.25 1177.25C1440.97 1177.25 1440.75 1177.47 1440.75 1177.75C1440.75 1178.03 1440.97 1178.25 1441.25 1178.25C1441.53 1178.25 1441.75 1178.03 1441.75 1177.75C1441.75 1177.47 1441.53 1177.25 1441.25 1177.25Z" fill="#494CAD"/><path d="M1454 1165.75H1442C1441.59 1165.75 1441.25 1165.41 1441.25 1165C1441.25 1164.59 1441.59 1164.25 1442 1164.25H1454C1454.41 1164.25 1454.75 1164.59 1454.75 1165C1454.75 1165.41 1454.41 1165.75 1454 1165.75Z" fill="#494CAD"/></svg></span><h3>Order Automation</h3><p>Catch price errors and send each order to the right supplier automatically.</p><a class="mlnk" href="#m-cycle">EXPLORE ORDER AUTOMATION<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M7.62 3.95L11.67 8l-4.05 4.05M.33 8h11.22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article><article class="mecard rv" style="--d:0.18s"><span class="meic"><svg viewBox="1433 1465 24 24" fill="none" aria-hidden="true"><path d="M1445 1478.3C1444.87 1478.3 1444.74 1478.27 1444.62 1478.2L1435.79 1473.09C1435.44 1472.88 1435.31 1472.42 1435.52 1472.06C1435.73 1471.7 1436.19 1471.58 1436.55 1471.79L1445 1476.68L1453.4 1471.82C1453.76 1471.61 1454.22 1471.74 1454.43 1472.09C1454.64 1472.45 1454.51 1472.91 1454.16 1473.12L1445.39 1478.2C1445.26 1478.26 1445.13 1478.3 1445 1478.3Z" fill="#494CAD"/><path d="M1445 1487.36C1444.59 1487.36 1444.25 1487.02 1444.25 1486.61V1477.54C1444.25 1477.13 1444.59 1476.79 1445 1476.79C1445.41 1476.79 1445.75 1477.13 1445.75 1477.54V1486.61C1445.75 1487.02 1445.41 1487.36 1445 1487.36Z" fill="#494CAD"/><path d="M1445 1487.75C1444.12 1487.75 1443.25 1487.56 1442.56 1487.18L1437.22 1484.21C1435.77 1483.41 1434.64 1481.48 1434.64 1479.82V1474.17C1434.64 1472.51 1435.77 1470.59 1437.22 1469.78L1442.56 1466.82C1443.93 1466.06 1446.07 1466.06 1447.44 1466.82L1452.78 1469.79C1454.23 1470.59 1455.36 1472.52 1455.36 1474.18V1479.83C1455.36 1481.49 1454.23 1483.41 1452.78 1484.22L1447.44 1487.18C1446.75 1487.56 1445.88 1487.75 1445 1487.75ZM1445 1467.75C1444.37 1467.75 1443.75 1467.88 1443.29 1468.13L1437.95 1471.1C1436.99 1471.63 1436.14 1473.07 1436.14 1474.17V1479.82C1436.14 1480.92 1436.99 1482.36 1437.95 1482.9L1443.29 1485.87C1444.2 1486.38 1445.8 1486.38 1446.71 1485.87L1452.05 1482.9C1453.01 1482.36 1453.86 1480.93 1453.86 1479.82V1474.17C1453.86 1473.07 1453.01 1471.63 1452.05 1471.09L1446.71 1468.12C1446.25 1467.88 1445.63 1467.75 1445 1467.75Z" fill="#494CAD"/></svg></span><h3>QuickBooks and NetSuite Syncs</h3><p>Orders and invoices land in your accounting system with no re-keying.</p><a class="mlnk" href="#m-cycle">EXPLORE INTEGRATIONS<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M7.62 3.95L11.67 8l-4.05 4.05M.33 8h11.22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article></div>
+</div></section>
+
+<section class="mcycle" id="m-cycle"><div class="mc">
+<h2 class="mh2 rv">From Purchase Order <i>To Invoice</i></h2>
+<p class="msub rv">Every order runs the same four steps.</p>
+<ol class="msteps"><span class="mtrack" aria-hidden="true"></span><span class="mrun" aria-hidden="true"></span><li class="mstep rv" data-s="0"><span class="mbdg">01</span><article class="mpc"><span class="mpic"><svg viewBox="739 2085 24 24" fill="none" aria-hidden="true"><path d="M748 2107H754C759 2107 761 2105 761 2100V2094C761 2089 759 2087 754 2087H748C743 2087 741 2089 741 2094V2100C741 2105 743 2107 748 2107Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M748 2096.51L751 2099.51L754 2096.51" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M751 2099.51V2091.51" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M745 2101.51C748.89 2102.81 753.11 2102.81 757 2101.51" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg></span><div class="mpt"><h3>Receive</h3><p>An EDI 850 arrives and becomes an order.</p></div><div class="mpx"><img src="assets/chip-edi-850.webp" alt="EDI 850" class="mchip"></div></article></li><li class="mstep rv" data-s="1"><span class="mbdg">02</span><article class="mpc"><span class="mpic"><svg viewBox="1310 2430 24 24" fill="none" aria-hidden="true"><path d="M1319 2452H1325C1330 2452 1332 2450 1332 2445V2439C1332 2434 1330 2432 1325 2432H1319C1314 2432 1312 2434 1312 2439V2445C1312 2450 1314 2452 1319 2452Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M1317.75 2442L1320.58 2444.83L1326.25 2439.17" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg></span><div class="mpt"><h3>Validate and route</h3><p>Prices are checked. The order goes to the right supplier by EDI, email, or portal.</p></div><div class="mpx"><img src="assets/doc-edi-850.webp" alt="EDI 850 document" class="mdoc"></div></article></li><li class="mstep rv" data-s="2"><span class="mbdg">03</span><article class="mpc"><span class="mpic"><svg viewBox="737 2848 24 24" fill="none" aria-hidden="true"><path d="M760 2865.91C760.02 2866.66 759.82 2867.37 759.46 2867.98C759.26 2868.34 758.99 2868.67 758.69 2868.94C758 2869.58 757.09 2869.97 756.08 2870C754.62 2870.03 753.33 2869.28 752.62 2868.13C752.24 2867.54 752.01 2866.83 752 2866.08C751.97 2864.82 752.53 2863.68 753.43 2862.93C754.11 2862.37 754.97 2862.02 755.91 2862C758.12 2861.95 759.95 2863.7 760 2865.91Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M754.44 2866.03L755.45 2866.99L757.54 2864.97" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M740.17 2855.44L749 2860.55L757.77 2855.47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M749 2869.61V2860.54" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M758.61 2857.17V2862.83C758.61 2862.88 758.61 2862.92 758.6 2862.97C757.9 2862.36 757 2862 756 2862C755.06 2862 754.19 2862.33 753.5 2862.88C752.58 2863.61 752 2864.74 752 2866C752 2866.75 752.21 2867.46 752.58 2868.06C752.67 2868.22 752.78 2868.37 752.9 2868.51L751.07 2869.52C749.93 2870.16 748.07 2870.16 746.93 2869.52L741.59 2866.56C740.38 2865.89 739.39 2864.21 739.39 2862.83V2857.17C739.39 2855.79 740.38 2854.11 741.59 2853.44L746.93 2850.48C748.07 2849.84 749.93 2849.84 751.07 2850.48L756.41 2853.44C757.62 2854.11 758.61 2855.79 758.61 2857.17Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg></span><div class="mpt"><h3>Fulfill</h3><p>Acknowledgment (855), ship notice (856), and invoice (810) flow back.</p></div><div class="mpx"><span class="mchips"><img src="assets/chip-edi-855.webp" alt="EDI 855" class="mchip"><img src="assets/chip-edi-856.webp" alt="EDI 856" class="mchip"><img src="assets/chip-edi-810.webp" alt="EDI 810" class="mchip"></span></div></article></li><li class="mstep rv" data-s="3"><span class="mbdg">04</span><article class="mpc"><span class="mpic"><svg viewBox="166 2446 24 24" fill="none" aria-hidden="true"><path d="M169.58 2451.16H183.42C185.08 2451.16 186.42 2452.5 186.42 2454.16V2457.48" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M172.74 2448L169.58 2451.16L172.74 2454.32" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M186.42 2464.84H172.58C170.92 2464.84 169.58 2463.5 169.58 2461.84V2458.52" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/><path d="M183.26 2468L186.42 2464.84L183.26 2461.68" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#494CAD"/></svg></span><div class="mpt"><h3>Sync</h3><p>QuickBooks or NetSuite updates with no re-entry.</p></div><div class="mpx"><span class="mchips"><img src="assets/quickbooks-wordmark.webp" alt="QuickBooks" class="mwm"><img src="assets/oracle-netsuite.webp" alt="Oracle NetSuite" class="mwm"></span></div></article></li></ol>
+</div></section>
+
+<section id="m-why"><div class="mc">
+<h2 class="mh2 rv">Why Teams Choose <i>Commerce Network?</i></h2>
+<div class="mwhys"><article class="mwhy rv" data-w="0" style="--d:0.00s"><span class="mwic"><svg viewBox="681 3504 32 32" fill="none" aria-hidden="true"><path d="M683.667 3506.67H685.987C687.427 3506.67 688.56 3507.91 688.44 3509.33L687.333 3522.61C687.147 3524.79 688.867 3526.65 691.053 3526.65H705.253C707.173 3526.65 708.853 3525.08 709 3523.17L709.72 3513.17C709.88 3510.96 708.2 3509.16 705.973 3509.16H688.76" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M704.333 3531.67C704.333 3532.59 703.587 3533.33 702.667 3533.33C701.746 3533.33 701 3532.59 701 3531.67C701 3530.75 701.746 3530 702.667 3530C703.587 3530 704.333 3530.75 704.333 3531.67Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M693.667 3531.67C693.667 3532.59 692.92 3533.33 692 3533.33C691.079 3533.33 690.333 3532.59 690.333 3531.67C690.333 3530.75 691.079 3530 692 3530C692.92 3530 693.667 3530.75 693.667 3531.67Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M693 3514.67H709" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg></span><h3>One platform</h3><p>EDI, government orders, and accounting sync in one system.</p></article><article class="mwhy rv" data-w="1" style="--d:0.06s"><span class="mwic"><svg viewBox="881 3786 32 32" fill="none" aria-hidden="true"><path d="M885.227 3795.92L897 3802.73L908.693 3795.96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M897 3814.81V3802.72" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M894.24 3789.31L887.12 3793.25C885.507 3794.15 884.187 3796.39 884.187 3798.23V3805.76C884.187 3807.6 885.507 3809.84 887.12 3810.73L894.24 3814.69C895.76 3815.53 898.253 3815.53 899.773 3814.69L906.893 3810.73C908.507 3809.84 909.827 3807.6 909.827 3805.76V3798.23C909.827 3796.39 908.507 3794.15 906.893 3793.25L899.773 3789.29C898.24 3788.45 895.76 3788.45 894.24 3789.31Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg></span><h3>EDI &amp; non-EDI partners</h3><p>Suppliers without EDI still get orders by email or portal.</p></article><article class="mwhy rv" data-w="2" style="--d:0.12s"><span class="mwic"><svg viewBox="490 3786 32 32" fill="none" aria-hidden="true"><path d="M510 3802C510 3804.21 508.209 3806 506 3806C503.791 3806 502 3804.21 502 3802C502 3799.79 503.791 3798 506 3798C508.209 3798 510 3799.79 510 3802Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M492.667 3803.17V3800.83C492.667 3799.44 493.8 3798.29 495.2 3798.29C497.613 3798.29 498.6 3796.59 497.387 3794.49C496.693 3793.29 497.107 3791.73 498.32 3791.04L500.627 3789.72C501.68 3789.09 503.04 3789.47 503.667 3790.52L503.813 3790.77C505.013 3792.87 506.987 3792.87 508.2 3790.77L508.347 3790.52C508.973 3789.47 510.333 3789.09 511.387 3789.72L513.693 3791.04C514.907 3791.73 515.32 3793.29 514.627 3794.49C513.413 3796.59 514.4 3798.29 516.813 3798.29C518.2 3798.29 519.347 3799.43 519.347 3800.83V3803.17C519.347 3804.56 518.213 3805.71 516.813 3805.71C514.4 3805.71 513.413 3807.41 514.627 3809.51C515.32 3810.72 514.907 3812.27 513.693 3812.96L511.387 3814.28C510.333 3814.91 508.973 3814.53 508.347 3813.48L508.2 3813.23C507 3811.13 505.027 3811.13 503.813 3813.23L503.667 3813.48C503.04 3814.53 501.68 3814.91 500.627 3814.28L498.32 3812.96C497.107 3812.27 496.693 3810.71 497.387 3809.51C498.6 3807.41 497.613 3805.71 495.2 3805.71C493.8 3805.71 492.667 3804.56 492.667 3803.17Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg></span><h3>Automation with control</h3><p>Run orders automatically or send them to manual review.</p></article><article class="mwhy rv" data-w="3" style="--d:0.18s"><span class="mwic"><svg viewBox="490 3397 32 32" fill="none" aria-hidden="true"><path d="M514 3422.15H512.987C511.92 3422.15 510.907 3422.56 510.16 3423.31L507.88 3425.56C506.84 3426.59 505.147 3426.59 504.107 3425.56L501.827 3423.31C501.08 3422.56 500.053 3422.15 499 3422.15H498C495.787 3422.15 494 3420.37 494 3418.19V3403.64C494 3401.45 495.787 3399.68 498 3399.68H514C516.213 3399.68 518 3401.45 518 3403.64V3418.19C518 3420.36 516.213 3422.15 514 3422.15Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M499.333 3409.21C499.333 3407.97 500.347 3406.96 501.587 3406.96C502.827 3406.96 503.84 3407.97 503.84 3409.21C503.84 3411.72 500.28 3411.99 499.493 3414.37C499.333 3414.87 499.747 3415.36 500.267 3415.36H503.84" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M511.387 3415.35V3407.73C511.387 3407.39 511.16 3407.08 510.827 3406.99C510.493 3406.89 510.133 3407.03 509.947 3407.32C508.987 3408.87 507.947 3410.63 507.04 3412.17C506.893 3412.43 506.893 3412.76 507.04 3413.01C507.187 3413.27 507.467 3413.43 507.773 3413.43H512.667" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg></span><h3>Managed EDI &amp; 24/7 support</h3><p>We handle setup, monitoring, and troubleshooting.</p></article></div>
+<div class="mstats">
+<div class="mstat rv"><b data-to="10" data-suf="+">10+</b><span>Years in operation</span></div>
+<div class="mstat rv" style="--d:.1s"><b data-to="100" data-suf="+">100+</b><span>Trading Partners</span></div>
+<div class="mstat rv" style="--d:.2s"><b data-to="200" data-suf="k+">200k+</b><span>Transaction Volume</span></div>
+</div>
+</div></section>
+
+<section class="mfaqsec" id="m-faq"><div class="mc">
+<div class="mfaqhead"><h2 class="rv">Quick <i>answers</i></h2><button id="m-collapse" class="btn btn-outline rv">COLLAPSE ALL</button></div>
+<div class="mfaqs"><div class="faq mfaq rv"><button class="q" aria-expanded="true"><span>Which EDI documents are supported?</span><svg viewBox="0 0 24 24" fill="none"><path d="M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10Z" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.17 14.83l5.66-5.66M14.83 14.83L9.17 9.17" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="an"><p>EDI 850, 855, 856, 810, 860, and 997.</p></div></div><div class="faq mfaq rv"><button class="q" aria-expanded="true"><span>Do my suppliers need EDI?</span><svg viewBox="0 0 24 24" fill="none"><path d="M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10Z" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.17 14.83l5.66-5.66M14.83 14.83L9.17 9.17" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="an"><p>No. Orders can go by email or portal.</p></div></div><div class="faq mfaq rv"><button class="q" aria-expanded="true"><span>Can I run government and commercial orders together?</span><svg viewBox="0 0 24 24" fill="none"><path d="M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10Z" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.17 14.83l5.66-5.66M14.83 14.83L9.17 9.17" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="an"><p>Yes. Both run through the same platform.</p></div></div></div>
+</div></section>
+
+<section id="m-cta"><div class="mc">
+<div class="mcta rv">
+<img class="mrocket" src="assets/rocket.webp" alt="" width="193" height="193">
+<h2>See Your Order <i>Process Running in Commerce Network</i></h2>
+<p>We will walk through your current process, from the first EDI 850 to the invoice.</p>
+<div class="mbtns"><a class="btn btn-white" href="#m-cta">REQUEST A DEMO</a><a class="btn btn-ghost" href="#m-edi">EXPLORE EDI SERVICES</a></div>
+<div class="mcontact">
+<a href="tel:2022807060"><svg viewBox="475 5100 24 24" fill="none" aria-hidden="true"><path d="M496.97 5118.33C496.97 5118.69 496.89 5119.06 496.72 5119.42C496.55 5119.78 496.33 5120.12 496.04 5120.44C495.55 5120.98 495.01 5121.37 494.4 5121.62C493.8 5121.87 493.15 5122 492.45 5122C491.43 5122 490.34 5121.76 489.19 5121.27C488.04 5120.78 486.89 5120.12 485.75 5119.29C484.6 5118.45 483.51 5117.52 482.47 5116.49C481.44 5115.45 480.51 5114.36 479.68 5113.22C478.86 5112.08 478.2 5110.94 477.72 5109.81C477.24 5108.67 477 5107.58 477 5106.54C477 5105.86 477.12 5105.21 477.36 5104.61C477.6 5104 477.98 5103.44 478.51 5102.94C479.15 5102.31 479.85 5102 480.59 5102C480.87 5102 481.15 5102.06 481.4 5102.18C481.66 5102.3 481.89 5102.48 482.07 5102.74L484.39 5106.01C484.57 5106.26 484.7 5106.49 484.79 5106.71C484.88 5106.92 484.93 5107.13 484.93 5107.32C484.93 5107.56 484.86 5107.8 484.72 5108.03C484.59 5108.26 484.4 5108.5 484.16 5108.74L483.4 5109.53C483.29 5109.64 483.24 5109.77 483.24 5109.93C483.24 5110.01 483.25 5110.08 483.27 5110.16C483.3 5110.24 483.33 5110.3 483.35 5110.36C483.53 5110.69 483.84 5111.12 484.28 5111.64C484.73 5112.16 485.21 5112.69 485.73 5113.22C486.27 5113.75 486.79 5114.24 487.32 5114.69C487.84 5115.13 488.27 5115.43 488.61 5115.61C488.66 5115.63 488.72 5115.66 488.79 5115.69C488.87 5115.72 488.95 5115.73 489.04 5115.73C489.21 5115.73 489.34 5115.67 489.45 5115.56L490.21 5114.81C490.46 5114.56 490.7 5114.37 490.93 5114.25C491.16 5114.11 491.39 5114.04 491.64 5114.04C491.83 5114.04 492.03 5114.08 492.25 5114.17C492.47 5114.26 492.7 5114.39 492.95 5114.56L496.26 5116.91C496.52 5117.09 496.7 5117.3 496.81 5117.55C496.91 5117.8 496.97 5118.05 496.97 5118.33Z" stroke-width="1.5" stroke-miterlimit="10" stroke="white"/></svg>202-280-7060</a>
+<a href="mailto:info@commerce-network.com"><svg viewBox="701 5102 24 24" fill="none" aria-hidden="true"><path d="M718 5120.5H708C705 5120.5 703 5119 703 5115.5V5108.5C703 5105 705 5103.5 708 5103.5H718C721 5103.5 723 5105 723 5108.5V5115.5C723 5119 721 5120.5 718 5120.5Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M718 5109L714.87 5111.5C713.84 5112.32 712.15 5112.32 711.12 5111.5L708 5109" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></svg>info@commerce-network.com</a>
+<a href="https://commerce-network.io"><svg viewBox="1090 5100 24 24" fill="none" aria-hidden="true"><path d="M1112 5112C1112 5117.52 1107.52 5122 1102 5122C1096.48 5122 1092 5117.52 1092 5112C1092 5106.48 1096.48 5102 1102 5102C1107.52 5102 1112 5106.48 1112 5112Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M1098 5103H1099C1097.05 5108.84 1097.05 5115.16 1099 5121H1098" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M1105 5103C1106.95 5108.84 1106.95 5115.16 1105 5121" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M1093 5116V5115C1098.84 5116.95 1105.16 5116.95 1111 5115V5116" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M1093 5109C1098.84 5107.05 1105.16 5107.05 1111 5109" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></svg>commerce-network.io</a>
+</div>
+</div>
+</div></section>
+
+<footer class="mfoot"><div class="mc">
+<img class="mflogo" src="assets/logo-commerce-network-white.webp" alt="Commerce Network" width="231" height="80">
+<p>Commerce Network connects your ERP, accounting, eCommerce, and supplier systems into one automated order workflow.</p>
+<div class="mfcols">
+<div><h4>COMPANY</h4><a href="#m-hero">Home</a><a href="#m-edi">Features</a><a href="#m-edi">E-commerce Suite</a><a href="#m-edi">EDI Services</a></div>
+<div><h4>RESOURCES</h4><a href="#m-why">Why choose us?</a><a href="#m-faq">FAQ</a></div>
+<div><h4>CONNECT</h4><a href="#m-cta">Contact Us</a><a href="tel:2022807060">202-280-7060</a></div>
+</div>
+<div class="msocs"><a class="msoc" href="#m-cta" aria-label="LinkedIn"><svg viewBox="1580 5749 40 40" fill="none" aria-hidden="true"><path d="M1593.81 5761C1592.72 5761 1592 5761.75 1592 5762.73C1592 5763.69 1592.69 5764.47 1593.76 5764.47C1594.91 5764.47 1595.63 5763.69 1595.6 5762.73C1595.6 5761.75 1594.91 5761 1593.81 5761ZM1604.05 5765.59C1602.21 5765.59 1601.09 5766.65 1600.64 5767.4H1600.59L1600.43 5765.83H1597.47C1597.49 5766.84 1597.55 5768.01 1597.55 5769.4V5777H1600.96V5770.57C1600.96 5770.25 1600.99 5769.93 1601.07 5769.69C1601.33 5769.05 1601.89 5768.39 1602.83 5768.39C1604.08 5768.39 1604.56 5769.37 1604.56 5770.81V5777H1608V5770.41C1608 5767.11 1606.29 5765.59 1604.05 5765.59ZM1592.08 5765.83V5777H1595.49V5765.83H1592.08Z" fill="currentColor"/></svg></a><a class="msoc" href="#m-cta" aria-label="Facebook"><svg viewBox="1640 5749 40 40" fill="none" aria-hidden="true"><path d="M1661.5 5764H1664V5761H1661.5C1659.57 5761 1658 5762.57 1658 5764.5V5766H1656V5769H1658V5777H1661V5769H1663.5L1664 5766H1661V5764.5C1661 5764.23 1661.23 5764 1661.5 5764Z" fill="currentColor"/></svg></a><a class="msoc" href="#m-cta" aria-label="Instagram"><svg viewBox="1700 5749 40 40" fill="none" aria-hidden="true"><path d="M1720 5761C1717.82 5761 1717.55 5761.01 1716.7 5761.05C1715.85 5761.09 1715.27 5761.22 1714.76 5761.42C1714.23 5761.62 1713.74 5761.94 1713.34 5762.34C1712.94 5762.74 1712.62 5763.23 1712.42 5763.76C1712.22 5764.27 1712.09 5764.85 1712.05 5765.7C1712.01 5766.55 1712 5766.82 1712 5769C1712 5771.17 1712.01 5771.44 1712.05 5772.3C1712.09 5773.15 1712.22 5773.73 1712.42 5774.24C1712.62 5774.77 1712.94 5775.26 1713.34 5775.65C1713.74 5776.06 1714.23 5776.38 1714.76 5776.58C1715.27 5776.77 1715.85 5776.91 1716.7 5776.95C1717.55 5776.99 1717.82 5777 1720 5777C1722.17 5777 1722.44 5776.99 1723.3 5776.95C1724.15 5776.91 1724.73 5776.77 1725.24 5776.58C1725.77 5776.38 1726.26 5776.06 1726.65 5775.65C1727.06 5775.26 1727.38 5774.77 1727.58 5774.24C1727.77 5773.73 1727.91 5773.15 1727.95 5772.3C1727.99 5771.44 1728 5771.17 1728 5769C1728 5766.82 1727.99 5766.55 1727.95 5765.7C1727.91 5764.85 1727.77 5764.27 1727.58 5763.76C1727.38 5763.23 1727.06 5762.74 1726.65 5762.34C1726.26 5761.93 1725.77 5761.62 1725.24 5761.42C1724.73 5761.22 1724.15 5761.09 1723.3 5761.05C1722.44 5761.01 1722.17 5761 1720 5761ZM1720 5762.44C1722.13 5762.44 1722.39 5762.45 1723.23 5762.49C1724.01 5762.52 1724.44 5762.65 1724.72 5762.76C1725.07 5762.89 1725.38 5763.1 1725.64 5763.36C1725.91 5763.62 1726.11 5763.93 1726.24 5764.28C1726.35 5764.56 1726.48 5764.99 1726.51 5765.76C1726.55 5766.61 1726.56 5766.86 1726.56 5769C1726.56 5771.13 1726.55 5771.39 1726.51 5772.23C1726.47 5773.01 1726.34 5773.44 1726.23 5773.72C1726.08 5774.09 1725.91 5774.36 1725.63 5774.64C1725.37 5774.9 1725.05 5775.11 1724.71 5775.24C1724.43 5775.35 1724 5775.48 1723.22 5775.51C1722.37 5775.55 1722.12 5775.56 1719.98 5775.56C1717.84 5775.56 1717.59 5775.55 1716.74 5775.51C1715.96 5775.47 1715.53 5775.34 1715.25 5775.23C1714.87 5775.08 1714.61 5774.91 1714.33 5774.63C1714.05 5774.35 1713.87 5774.08 1713.73 5773.71C1713.62 5773.43 1713.49 5773 1713.45 5772.22C1713.42 5771.38 1713.41 5771.12 1713.41 5768.99C1713.41 5766.86 1713.42 5766.6 1713.45 5765.75C1713.49 5764.97 1713.62 5764.54 1713.73 5764.26C1713.87 5763.88 1714.05 5763.62 1714.33 5763.34C1714.61 5763.06 1714.87 5762.88 1715.25 5762.74C1715.53 5762.63 1715.95 5762.5 1716.73 5762.46C1717.58 5762.43 1717.83 5762.42 1719.97 5762.42L1720 5762.44ZM1720 5764.89C1719.46 5764.89 1718.93 5765 1718.43 5765.21C1717.93 5765.41 1717.48 5765.71 1717.09 5766.1C1716.71 5766.48 1716.41 5766.93 1716.2 5767.43C1716 5767.93 1715.89 5768.46 1715.89 5769C1715.89 5769.54 1716 5770.07 1716.2 5770.57C1716.41 5771.07 1716.71 5771.52 1717.09 5771.9C1717.48 5772.29 1717.93 5772.59 1718.43 5772.79C1718.93 5773 1719.46 5773.11 1720 5773.11C1720.54 5773.11 1721.07 5773 1721.57 5772.79C1722.07 5772.59 1722.52 5772.29 1722.9 5771.9C1723.28 5771.52 1723.59 5771.07 1723.79 5770.57C1724 5770.07 1724.11 5769.54 1724.11 5769C1724.11 5768.46 1724 5767.93 1723.79 5767.43C1723.59 5766.93 1723.28 5766.48 1722.9 5766.1C1722.52 5765.71 1722.07 5765.41 1721.57 5765.21C1721.07 5765 1720.54 5764.89 1720 5764.89ZM1720 5771.67C1718.53 5771.67 1717.33 5770.47 1717.33 5769C1717.33 5767.53 1718.53 5766.33 1720 5766.33C1721.47 5766.33 1722.67 5767.53 1722.67 5769C1722.67 5770.47 1721.47 5771.67 1720 5771.67ZM1725.23 5764.73C1725.23 5764.98 1725.13 5765.23 1724.95 5765.41C1724.77 5765.59 1724.52 5765.69 1724.27 5765.69C1724.14 5765.69 1724.02 5765.67 1723.9 5765.62C1723.79 5765.57 1723.68 5765.5 1723.59 5765.41C1723.5 5765.32 1723.43 5765.21 1723.38 5765.1C1723.33 5764.98 1723.31 5764.86 1723.31 5764.73C1723.31 5764.6 1723.33 5764.48 1723.38 5764.36C1723.43 5764.25 1723.5 5764.14 1723.59 5764.05C1723.68 5763.96 1723.79 5763.89 1723.9 5763.84C1724.02 5763.8 1724.14 5763.77 1724.27 5763.77C1724.8 5763.77 1725.23 5764.2 1725.23 5764.73Z" fill="currentColor"/></svg></a><a class="msoc" href="#m-cta" aria-label="Email"><svg viewBox="1760 5749 40 40" fill="none" aria-hidden="true"><path d="M1788 5764.2C1788 5763.32 1787.28 5762.6 1786.4 5762.6H1773.6C1772.72 5762.6 1772 5763.32 1772 5764.2V5773.8C1772 5774.68 1772.72 5775.4 1773.6 5775.4H1786.4C1787.28 5775.4 1788 5774.68 1788 5773.8V5764.2ZM1786.4 5764.2L1780 5768.2L1773.6 5764.2H1786.4ZM1786.4 5773.8H1773.6V5765.8L1780 5769.8L1786.4 5765.8V5773.8Z" fill="currentColor"/></svg></a></div>
+<div class="mfbar"><svg viewBox="120 5757 24 24" fill="none" aria-hidden="true"><path d="M132 5779C126.48 5779 122 5774.52 122 5769C122 5763.48 126.48 5759 132 5759C137.52 5759 142 5763.48 142 5769C142 5774.52 137.52 5779 132 5779Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/><path d="M134.88 5772C134.17 5772.62 133.25 5773 132.24 5773C130.03 5773 128.24 5771.21 128.24 5769C128.24 5766.79 130.03 5765 132.24 5765C133.25 5765 134.17 5765.38 134.88 5766" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="white"/></svg><span>2026 Commerce Network</span><span>&middot;&nbsp;Dhumbarahi, Nepal</span><span>&middot;&nbsp;202-280-7060</span><a href="#m-top">Privacy Policy</a></div>
+<p class="mtm">NetSuite, QuickBooks, Amazon, Walmart, and Shopify are trademarks of their respective owners and are used here only to describe supported integrations.</p>
+</div></footer>
+</div>
 <div id="wrap"><div id="stage">
 <style>
 /* nav */
@@ -352,7 +592,7 @@ img{display:block}
 (function(){
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var stage=document.getElementById('stage'),wrap=document.getElementById('wrap'),S=1;
-  function fit(){S=window.innerWidth/1920;stage.style.transform='scale('+S+')';wrap.style.height=Math.ceil(5935*S)+'px'}
+  function fit(){if(window.innerWidth<1100){wrap.style.height='0px';return}S=window.innerWidth/1920;stage.style.transform='scale('+S+')';wrap.style.height=Math.ceil(5935*S)+'px'}
   addEventListener('resize',fit);fit();
 
   /* reveal on scroll */
@@ -429,6 +669,37 @@ img{display:block}
   /* in-page links */
   document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href'),t=id.length>1&&document.querySelector(id);e.preventDefault();if(t)window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY,behavior:'smooth'});
     if(a.classList.contains('nl')){document.querySelectorAll('.nl').forEach(function(n){n.classList.remove('on')});a.classList.add('on')}})});
+})();
+</script>
+
+<script>
+(function(){
+  var M=matchMedia('(max-width: 1099.98px)');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root=document.getElementById('m');
+  /* menu */
+  var head=root.querySelector('.mhead'),burger=root.querySelector('.mburger');
+  burger.addEventListener('click',function(){var o=head.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu')});
+  root.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){head.classList.remove('open');burger.setAttribute('aria-expanded',false)})});
+  /* in-page links on the mobile layout, offset for the sticky header */
+  root.querySelectorAll('a[href^="#m-"]').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();e.stopImmediatePropagation();
+    window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-(t.id==='m-top'?0:64),behavior:'smooth'})},true)});
+  /* faq */
+  var fq=[].slice.call(root.querySelectorAll('.mfaq')),cb=document.getElementById('m-collapse');
+  function sync(){cb.textContent=fq.every(function(f){return f.classList.contains('closed')})?'EXPAND ALL':'COLLAPSE ALL'}
+  fq.forEach(function(f){var b=f.querySelector('.q');b.addEventListener('click',function(e){e.stopImmediatePropagation();var c=f.classList.toggle('closed');b.setAttribute('aria-expanded',!c);sync()},true)});
+  cb.addEventListener('click',function(){var all=fq.every(function(f){return f.classList.contains('closed')});fq.forEach(function(f){f.classList.toggle('closed',!all);f.querySelector('.q').setAttribute('aria-expanded',all)});sync()});
+  /* order cycle: the dot runs down the track; the card it reaches grows */
+  var steps=[].slice.call(root.querySelectorAll('.mstep')),run=root.querySelector('.mrun'),list=root.querySelector('.msteps');
+  var whys=[].slice.call(root.querySelectorAll('.mwhy'));
+  var si=0,wi=0;
+  function place(){var s=steps[si],b=s.querySelector('.mbdg');run.style.transform='translateY('+(s.offsetTop+b.offsetTop+b.offsetHeight/2-7)+'px)'}
+  function tick(){steps.forEach(function(s,i){s.classList.toggle('act',i===si)});place()}
+  function wtick(){whys.forEach(function(w,i){w.classList.toggle('act',i===wi)})}
+  tick();wtick();addEventListener('resize',place);
+  if(reduce)return;
+  setInterval(function(){if(!M.matches||document.hidden)return;si=(si+1)%steps.length;tick()},3000);
+  setInterval(function(){if(!M.matches||document.hidden)return;wi=(wi+1)%whys.length;wtick()},3500);
 })();
 </script>
 </body>
